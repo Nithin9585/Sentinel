@@ -1,0 +1,15 @@
+langgraph
+pydantic
+sentence-transformers
+chromadb
+torch
+transformers
+fastapi
+uvicorn
+python-dotenv
+openai
+rank-bm25
+streamlit>=1.28.0
+streamlit-extras>=0.3.0
+plotly>=5.17.0
+pandas>=2.0.0

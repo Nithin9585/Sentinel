@@ -1,0 +1,4682 @@
+[
+    {
+        "id": "4ae40073-70e7-4fd3-a33a-0f1108b9867e",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Current",
+            "alcohol_consumption": "Social Drinking",
+            "drug_use": "None",
+            "family_history": "Mother with Hypertension and Father with Heart Disease",
+            "allergies": [
+                "Peanut Allergy",
+                "Shellfish Allergy"
+            ],
+            "current_medications": [
+                "Metoprolol",
+                "Lisinopril",
+                "Simvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 25.7,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 60,
+            "ldl": 150,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "The patient presented with symptoms of hypertension, including hypertension headaches and fatigue. Vital signs were stable, but the patient reported increased stress levels over the past 6 months. The patient's blood pressure was elevated at 140/90 mmHg. The patient was prescribed an increased dose of Lisinopril to better control blood pressure and a referral to a cardiologist for further evaluation.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Continue current medications and refer to cardiologist for further evaluation.",
+            "drug_recommendations": [
+                "Lisinopril",
+                "Hydrochlorothiazide"
+            ],
+            "summary": "The patient has hypertension and requires further evaluation and treatment to manage blood pressure."
+        }
+    },
+    {
+        "id": "1d0923b8-677e-43fc-ab61-1ea7f28984ea",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Peanut allergy",
+                "Shellfish allergy"
+            ],
+            "current_medications": [
+                "Atorvastatin 20mg",
+                "Amlodipine 5mg"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": null,
+            "triglycerides": 150,
+            "hdl": 60,
+            "ldl": 130,
+            "hba1c": null,
+            "glucose": 110,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "The patient is a 42-year-old male with a history of hypertension and hyperlipidemia. He is currently taking atorvastatin and amlodipine. His BMI is 28.5 and blood pressure is elevated at 140/90. He reports being a former smoker and has a family history of heart disease.",
+        "targets": {
+            "diagnosis": "Hypertension with Hyperlipidemia",
+            "treatment_plan": "Continue current medication regimen and lifestyle modifications. Consider referral to cardiology for further evaluation.",
+            "drug_recommendations": [
+                "Lisinopril 10mg",
+                "Simvastatin 40mg"
+            ],
+            "summary": "The patient requires continued management of his hypertension and hyperlipidemia through medication and lifestyle modifications."
+        }
+    },
+    {
+        "id": "2c93eafe-013c-49e0-8a6d-81f3739198ad",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Current",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Peanut allergy"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Aspirin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 30.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 240,
+            "triglycerides": 250,
+            "hdl": 60,
+            "ldl": 180,
+            "hba1c": 9.2,
+            "glucose": 220,
+            "insulin": 15.0,
+            "c_peptide": 6.0
+        },
+        "clinical_note": "Patient is a 45-year-old male with a history of hypertension and diabetes. He is currently smoking and has a family history of heart disease. His lab results show elevated cholesterol and triglycerides. He is currently taking metformin and aspirin.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes",
+            "treatment_plan": "Continue metformin and aspirin. Recommend lifestyle changes to lower cholesterol and triglycerides.",
+            "drug_recommendations": [
+                " Statin medication",
+                "Bile acid sequestrant"
+            ],
+            "summary": "Patient has hypertension and diabetes. Lifestyle changes and medication are recommended to manage his condition."
+        }
+    },
+    {
+        "id": "dc8c0135-0986-45d5-82fe-484331d7ed54",
+        "demographics": {
+            "age": 62,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social",
+            "drug_use": "No",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": null,
+            "triglycerides": 200,
+            "hdl": 50,
+            "ldl": 120,
+            "hba1c": 7.2,
+            "glucose": 130,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "The patient is a 62-year-old male with a history of hypertension and diabetes. He has smoked 10 cigarettes per day for 30 years but quit 10 years ago. His current medications include Metformin and Lisinopril. His blood pressure is elevated at 140/90 mmHg and his HbA1c is 7.2%. He is obese with a BMI of 29.5. His lipid profile is abnormal with a LDL of 120 and triglycerides of 200. He needs to follow a strict diet and exercise plan to manage his blood sugar and blood pressure.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes",
+            "treatment_plan": "Medication management and lifestyle modifications",
+            "drug_recommendations": [
+                "Metformin",
+                "Lisinopril",
+                "Simvastatin"
+            ],
+            "summary": "The patient needs to manage his hypertension and diabetes through strict medication adherence and lifestyle modifications."
+        }
+    },
+    {
+        "id": "19c414ee-2019-488d-9c7f-125195961bc3",
+        "demographics": {
+            "age": 52,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "Never",
+            "family_history": "Father had heart disease, Mother had diabetes",
+            "allergies": [
+                "Penicillin",
+                "Sulfa"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril",
+                "Aspirin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 240,
+            "triglycerides": 180,
+            "hdl": 50,
+            "ldl": 160,
+            "hba1c": 7.2,
+            "glucose": 140,
+            "insulin": 10.5,
+            "c_peptide": 2.1
+        },
+        "clinical_note": "Patient is a 52-year-old male with a history of hypertension and diabetes. He is currently on Metformin for diabetes and Lisinopril for hypertension. His blood pressure is elevated at 140/90, cholesterol is high at 240, and glucose is slightly elevated at 140. I will refer him to a cardiologist for further evaluation.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes",
+            "treatment_plan": "Continue Metformin and Lisinopril, refer to cardiologist for further evaluation.",
+            "drug_recommendations": [
+                "Atorvastatin for high cholesterol",
+                "Metformin for diabetes",
+                "Lisinopril for hypertension"
+            ],
+            "summary": "Patient is a 52-year-old male with hypertension and diabetes, requiring medication management and further evaluation."
+        }
+    },
+    {
+        "id": "7c098ce2-af96-4c56-83d4-6ec61e02c3be",
+        "demographics": {
+            "age": 42,
+            "gender": "Female",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social",
+            "drug_use": "No",
+            "family_history": "Mother had diabetes, Father had heart disease",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Metformin 500mg bid",
+                "Amlodipine 5mg daily"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 240,
+            "triglycerides": 220,
+            "hdl": 60,
+            "ldl": 180,
+            "hba1c": 8.2,
+            "glucose": 200,
+            "insulin": 20.0,
+            "c_peptide": 3.5
+        },
+        "clinical_note": "Patient is a 42-year-old female with a history of hypertension and diabetes. She is currently taking Metformin and Amlodipine. Her blood pressure is 140/90 and her HbA1c is 8.2. She is advised to continue her medications and follow up in 3 months.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes",
+            "treatment_plan": "Continuation of current medications and lifestyle modifications",
+            "drug_recommendations": [
+                "Metformin 500mg bid",
+                "Amlodipine 5mg daily"
+            ],
+            "summary": "Patient has a history of hypertension and diabetes and is currently being treated with medications and lifestyle modifications."
+        }
+    },
+    {
+        "id": "e1a715bc-5153-4565-962b-610c4ee4a22c",
+        "demographics": {
+            "age": 65,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social",
+            "drug_use": "Methamphetamine (10 years ago)",
+            "family_history": "Father had heart disease, Mother died of stroke",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Amlodipine"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 40,
+            "ldl": 160,
+            "hba1c": 7.1,
+            "glucose": 160,
+            "insulin": 5.8,
+            "c_peptide": 2.5
+        },
+        "clinical_note": "The patient is a 65-year-old male with a history of hypertension and diabetes. He presented with symptoms of chest pain and shortness of breath. Physical examination revealed a blood pressure of 140/90 and a BMI of 29.5. The patient has a family history of heart disease and stroke. He is currently on Metformin and Amlodipine. The patient's glucose level is elevated at 160 mg/dL, and his HbA1c is 7.1%. He has a history of smoking and uses alcohol socially. The patient is a former user of methamphetamine.",
+        "targets": {
+            "diagnosis": "Hypertension, Diabetes",
+            "treatment_plan": "Lifestyle modification, Medication adjustment",
+            "drug_recommendations": [
+                "Enalapril",
+                "Pioglitazone"
+            ],
+            "summary": "The patient requires lifestyle modifications and medication adjustments to manage his hypertension and diabetes."
+        }
+    },
+    {
+        "id": "5eaa7dd0-a2c4-4a67-a417-e151c33620c1",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "Recreational use in the past",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Latex allergy"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Amlodipine"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 60,
+            "ldl": 180,
+            "hba1c": 8.5,
+            "glucose": 180,
+            "insulin": 10.2,
+            "c_peptide": 1.8
+        },
+        "clinical_note": "Patient has a history of hypertension and diabetes. He is a former smoker and has a family history of heart disease. He is currently taking Metformin and Amlodipine. His blood pressure is elevated and his glucose levels are high. We need to monitor his condition closely and consider adding a statin to his medication regimen.",
+        "targets": {
+            "diagnosis": "Hypertension, Diabetes",
+            "treatment_plan": "Monitor blood pressure and glucose levels. Consider adding a statin to medication regimen.",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Metformin",
+                "Amlodipine"
+            ],
+            "summary": "Patient has a history of hypertension and diabetes. He is a former smoker and has a family history of heart disease."
+        }
+    },
+    {
+        "id": "f71579d0-0003-4bff-a394-eab015e8c308",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social Drinking",
+            "drug_use": "None",
+            "family_history": "Father had heart disease at 55",
+            "allergies": [
+                "Penicillin",
+                "Latex"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Sulfonylureas",
+                "Losartan"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 250,
+            "hdl": 35,
+            "ldl": 150,
+            "hba1c": 9.2,
+            "glucose": 240,
+            "insulin": 10.5,
+            "c_peptide": 3.2
+        },
+        "clinical_note": "Patient presents with hypertension and type 2 diabetes mellitus. Blood pressure is elevated at 140/90 mmHg. Fasting glucose is 240 mg/dL, and HbA1c is 9.2%. Patient is on Metformin and Sulfonylureas. Losartan has been added to control blood pressure.",
+        "targets": {
+            "diagnosis": "Hypertension and Type 2 Diabetes Mellitus",
+            "treatment_plan": "Medication management and lifestyle modifications to control blood pressure and blood glucose levels",
+            "drug_recommendations": [
+                "Metformin",
+                "Sulfonylureas",
+                "Losartan",
+                "Aspirin"
+            ],
+            "summary": "Patient requires close monitoring and medication adjustments to optimize blood pressure and glucose control."
+        }
+    },
+    {
+        "id": "f02ebb5e-c9ab-40ff-9ef0-1b6f76ac8e35",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Current",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "None",
+            "family_history": "> Father had heart disease at 55",
+            "allergies": [
+                "Peanuts"
+            ],
+            "current_medications": [
+                "Losartan",
+                "Simvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 240,
+            "triglycerides": 180,
+            "hdl": 50,
+            "ldl": 160,
+            "hba1c": 6.2,
+            "glucose": 120,
+            "insulin": 8.1,
+            "c_peptide": 2.3
+        },
+        "clinical_note": "Patient is a 42-year-old male Caucasian with hypertension. His blood pressure is 140/90 mmHg. He also has a history of high cholesterol with a total cholesterol of 240 mg/dL and LDL of 160 mg/dL. He is currently smoking and consumes moderate amounts of alcohol. He has a family history of heart disease in his father. He is on Losartan for hypertension and Simvastatin for high cholesterol.",
+        "targets": {
+            "diagnosis": "Hypertension with hyperlipidemia",
+            "treatment_plan": "Continue current medications, consider increasing Simvastatin dosage, and schedule follow-up appointment in 6 months.",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Metoprolol"
+            ],
+            "summary": "Patient is a high-risk individual with hypertension and hyperlipidemia. He should be closely monitored and treated aggressively to prevent cardiovascular events."
+        }
+    },
+    {
+        "id": "3654159f-c81b-41e3-bef8-34858a84c968",
+        "demographics": {
+            "age": 67,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "None",
+            "family_history": "Father had heart disease at 65",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Lisinopril",
+                "Atorvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 30.2,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 50,
+            "ldl": 150,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient is a 67-year-old male with hypertension and a history of smoking. He presents with symptoms of chest pain and shortness of breath. ECG shows signs of ischemia. Treatment plan includes medication adjustment and referral to cardiology.",
+        "targets": {
+            "diagnosis": "Hypertension and Ischemic Cardiomyopathy",
+            "treatment_plan": "Medication adjustment and cardiology referral",
+            "drug_recommendations": [
+                "Beta blockers",
+                "ACE inhibitors",
+                "Statins"
+            ],
+            "summary": "This patient requires ongoing management of hypertension and ischemic cardiomyopathy."
+        }
+    },
+    {
+        "id": "c20d2fed-f051-46ad-a146-3d7efce73f7b",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Lisinopril",
+                "Atorvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 26.8,
+            "blood_pressure": "130/80",
+            "cholesterol_total": 220,
+            "triglycerides": 170,
+            "hdl": 60,
+            "ldl": 140,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient presents with elevated blood pressure and abnormal lipid profile. He has a history of smoking but quit 5 years ago. His father had heart disease. He is currently taking Lisinopril and Atorvastatin. He will need to start a statin and consider an ACE inhibitor to manage his blood pressure.",
+        "targets": {
+            "diagnosis": "Hypertension with dyslipidemia",
+            "treatment_plan": "Start statin, adjust ACE inhibitor dosing",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Enalapril"
+            ],
+            "summary": "Patient requires intensified treatment for hypertension and dyslipidemia"
+        }
+    },
+    {
+        "id": "6554bfdf-5714-4d61-991c-9f8e8d37dd71",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Hypertension on father's side",
+            "allergies": [
+                "Peanut allergy",
+                "Shellfish allergy"
+            ],
+            "current_medications": [
+                "Atorvastatin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 40,
+            "ldl": 140,
+            "hba1c": 5.6,
+            "glucose": 90,
+            "insulin": 5.0,
+            "c_peptide": 1.8
+        },
+        "clinical_note": "The patient is a 42-year-old male with a history of hypertension. He is a former smoker with a family history of hypertension on his father's side. His current medications include Atorvastatin and Lisinopril. His lab results show elevated cholesterol and triglycerides. I will recommend lifestyle changes to reduce his risk factors.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Lifestyle modifications and medication adjustment",
+            "drug_recommendations": [
+                "Rosuvastatin",
+                "Amlodipine"
+            ],
+            "summary": "Reduce blood pressure through lifestyle changes and medication"
+        }
+    },
+    {
+        "id": "2abdc11a-8fd2-4392-8dd9-b1c34f49c657",
+        "demographics": {
+            "age": 52,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Occasional",
+            "drug_use": "None",
+            "family_history": "Hypertension on father's side",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Losartan"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 200,
+            "hdl": 60,
+            "ldl": 150,
+            "hba1c": 7.2,
+            "glucose": 150,
+            "insulin": 12.0,
+            "c_peptide": 2.5
+        },
+        "clinical_note": "The patient is a 52-year-old male with a history of hypertension and diabetes. He has a BMI of 28.5 and blood pressure of 140/90. His glucose level is elevated at 150 mg/dL. The patient is currently taking Metformin and Losartan.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes",
+            "treatment_plan": "Continue current medication regimen and schedule a follow-up appointment in 3 months",
+            "drug_recommendations": [
+                "Aspirin",
+                "Lisinopril"
+            ],
+            "summary": "The patient requires ongoing management of his hypertension and diabetes."
+        }
+    },
+    {
+        "id": "849770e0-ecb4-4502-abd7-d1d294caa5ef",
+        "demographics": {
+            "age": 64,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Socially",
+            "drug_use": "None",
+            "family_history": "Father has heart disease",
+            "allergies": [
+                "Latex"
+            ],
+            "current_medications": [
+                "Amlodipine",
+                "Metformin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 25.8,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 40,
+            "ldl": 160,
+            "hba1c": 8.2,
+            "glucose": 200,
+            "insulin": 10.5,
+            "c_peptide": 2.8
+        },
+        "clinical_note": "Patient is a 64-year-old male with a history of hypertension and diabetes. He has been smoking for 20 years but quit 5 years ago. His blood pressure is elevated and his lipid profile is abnormal. He is currently on Amlodipine and Metformin. I recommend starting him on a statin and adjusting his current medications.",
+        "targets": {
+            "diagnosis": "Uncontrolled Hypertension and Diabetes",
+            "treatment_plan": "Initiate statin, adjust current medications, and lifestyle modifications",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Lisinopril"
+            ],
+            "summary": "Patient requires aggressive management of hypertension and diabetes"
+        }
+    },
+    {
+        "id": "5a4f963f-4e8a-4356-b657-2aafdb46bf0c",
+        "demographics": {
+            "age": 65,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": true,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "None",
+            "family_history": "Mother had heart disease, Father had hypertension",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Lisinopril",
+                "Aspirin",
+                "Simvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 60,
+            "ldl": 160,
+            "hba1c": 6.5,
+            "glucose": 120,
+            "insulin": 5.0,
+            "c_peptide": 3.0
+        },
+        "clinical_note": "This 65-year-old male presents with hypertension and a history of heart disease. His BMI is 28.5, and his blood pressure is 140/90. His cholesterol levels are elevated, with a total cholesterol of 220 and an LDL of 160. He has a history of smoking, but has quit for 10 years. He is currently on Lisinopril, Aspirin, and Simvastatin. I plan to continue these medications and monitor his blood pressure and cholesterol levels closely.",
+        "targets": {
+            "diagnosis": "Hypertension and Heart Disease",
+            "treatment_plan": "Continue current medications, monitor blood pressure and cholesterol levels, and consider lifestyle modifications such as diet and exercise.",
+            "drug_recommendations": [
+                "Lisinopril",
+                "Aspirin",
+                "Simvastatin"
+            ],
+            "summary": "This patient requires continued management of his hypertension and heart disease through medication and lifestyle modifications. Close monitoring of his blood pressure and cholesterol levels is necessary to prevent further complications."
+        }
+    },
+    {
+        "id": "f01f1b7f-af32-4e16-aa0b-343361da483f",
+        "demographics": {
+            "age": 62,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Current",
+            "alcohol_consumption": "Social",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 240,
+            "triglycerides": 180,
+            "hdl": 40,
+            "ldl": 160,
+            "hba1c": 7.2,
+            "glucose": 180,
+            "insulin": 8.0,
+            "c_peptide": 1.8
+        },
+        "clinical_note": "Patient presents with hypertension and diabetes. Blood pressure is elevated at 140/90. Fasting glucose is 180. HbA1c is 7.2. Plan to increase medication dosage and monitor glucose levels.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes",
+            "treatment_plan": "Increase medication dosage and monitor glucose levels",
+            "drug_recommendations": [
+                "Lisinopril",
+                "Metformin",
+                "Metformin XR"
+            ],
+            "summary": "Patient needs to manage hypertension and diabetes through medication and lifestyle changes."
+        }
+    },
+    {
+        "id": "5ce2e8f9-85c7-4dc0-89e4-1177f9d0dcb1",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "No history",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Lisinopril",
+                "Metformin",
+                "Aspirin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.8,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 240,
+            "triglycerides": 320,
+            "hdl": 50,
+            "ldl": 180,
+            "hba1c": 8.2,
+            "glucose": 250,
+            "insulin": 5.5,
+            "c_peptide": 4.2
+        },
+        "clinical_note": "Patient is a 42-year-old male with hypertension and diabetes. He has a history of smoking and a family history of heart disease. His current medications include lisinopril, metformin, and aspirin. He is overweight with a BMI of 29.8. His lab results show elevated cholesterol and triglycerides, as well as high glucose and HbA1c levels. He requires further evaluation and management of his cardiovascular risk factors.",
+        "targets": {
+            "diagnosis": "Hypertension, Diabetes",
+            "treatment_plan": "Continue current medications, consider lifestyle modifications and further evaluation.",
+            "drug_recommendations": [
+                "Lisinopril",
+                "Metformin",
+                "Aspirin",
+                "Atorvastatin"
+            ],
+            "summary": "Patient requires continued management of hypertension and diabetes, with a focus on reducing cardiovascular risk."
+        }
+    },
+    {
+        "id": "f93cdd90-904f-4547-b9c5-7f6b9fac6b50",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Socially",
+            "drug_use": "None",
+            "family_history": "Mother has diabetes, Father has heart disease",
+            "allergies": [
+                "Peanut allergy"
+            ],
+            "current_medications": [
+                "Metformin 500mg BID",
+                "Lisinopril 10mg daily"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 230,
+            "triglycerides": 150,
+            "hdl": 60,
+            "ldl": 170,
+            "hba1c": 7.2,
+            "glucose": 140,
+            "insulin": 5.0,
+            "c_peptide": 3.8
+        },
+        "clinical_note": "The patient has a history of hypertension and diabetes, with a current blood pressure of 140/90 and HbA1c of 7.2%. He is currently taking Metformin and Lisinopril. His cholesterol levels are elevated, with a total cholesterol of 230 and LDL of 170. He has a family history of diabetes and heart disease. He has a peanut allergy and is a former smoker.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes",
+            "treatment_plan": "Continue metformin and lisinopril, improve diet and increase exercise",
+            "drug_recommendations": [
+                "Atorvastatin 20mg daily",
+                "Amlodipine 5mg daily"
+            ],
+            "summary": "The patient requires ongoing management of their hypertension and diabetes, with a focus on improving their cholesterol levels and reducing their cardiovascular risk."
+        }
+    },
+    {
+        "id": "7f0547d3-d716-4b3f-813a-0f383774d59e",
+        "demographics": {
+            "age": 62,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": true,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had heart disease, Mother had diabetes",
+            "allergies": [
+                "Penicillin",
+                "Sulfa"
+            ],
+            "current_medications": [
+                "Metoprolol",
+                "Atorvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 32.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 250,
+            "triglycerides": 350,
+            "hdl": 60,
+            "ldl": 180,
+            "hba1c": 8.2,
+            "glucose": 240,
+            "insulin": 50.0,
+            "c_peptide": 3.5
+        },
+        "clinical_note": "Pt with HTN, CHD, and DM. BP 140/90, LDL 180, HbA1c 8.2. Started on Lisinopril and Simvastatin.",
+        "targets": {
+            "diagnosis": "Hypertension, Heart Disease, Diabetes",
+            "treatment_plan": "Lisinopril, Simvastatin, Metformin",
+            "drug_recommendations": [
+                "Lisinopril",
+                "Simvastatin",
+                "Metformin"
+            ],
+            "summary": "Patient with hypertension, heart disease, and diabetes. Recommended treatment is Lisinopril, Simvastatin, and Metformin."
+        }
+    },
+    {
+        "id": "552b556e-5121-413d-b3d4-66dd6c4648df",
+        "demographics": {
+            "age": 65,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social Drinkers",
+            "drug_use": "Past Substance Abuse",
+            "family_history": "Father had Heart Disease",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Aspirin",
+                "Atorvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 200,
+            "hdl": 60,
+            "ldl": 140,
+            "hba1c": 5.5,
+            "glucose": 110,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient presented with symptoms of hypertension. ECG and echocardiogram results indicate no signs of heart disease. Patient's BMI indicates obesity and will be referred to primary care for weight management. Treatment plan will focus on lifestyle modifications and medication management.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Lifestyle modifications and medication management",
+            "drug_recommendations": [
+                "Losartan",
+                "Amlodipine"
+            ],
+            "summary": "Patient is a 65-year-old male with hypertension and obesity."
+        }
+    },
+    {
+        "id": "6d53a57b-6911-4c75-9f9d-6f30347a53eb",
+        "demographics": {
+            "age": 62,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Current",
+            "alcohol_consumption": "Social",
+            "drug_use": "None",
+            "family_history": "Father had heart attack at age 55",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Losartan 50mg daily"
+            ]
+        },
+        "lab_results": {
+            "bmi": 30.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 240,
+            "triglycerides": 300,
+            "hdl": 60,
+            "ldl": 180,
+            "hba1c": 5.8,
+            "glucose": 120,
+            "insulin": 5.0,
+            "c_peptide": 2.5
+        },
+        "clinical_note": "Patient is a 62-year-old male with a history of hypertension and a current smoker. He presented with symptoms of chest pain and shortness of breath. The physical exam reveals a blood pressure of 140/90 and a BMI of 30.5. The ECG shows signs of left ventricular hypertrophy. The patient's cholesterol profile shows an elevated LDL level of 180. He is scheduled for a stress test and further evaluation.",
+        "targets": {
+            "diagnosis": "Hypertension with Hyperlipidemia",
+            "treatment_plan": "Lifestyle modifications and statin therapy",
+            "drug_recommendations": [
+                "Atorvastatin 80mg daily",
+                "Lisinopril 20mg daily"
+            ],
+            "summary": "Patient needs to lose weight and start a statin to reduce cardiovascular risk"
+        }
+    },
+    {
+        "id": "5d8c415a-1c05-4bdd-b06a-07d07a4c640b",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "White"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "No",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Aspirin",
+                "Atorvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 27.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 60,
+            "ldl": 160,
+            "hba1c": null,
+            "glucose": 90,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient is a 45-year-old male with a history of hypertension. He is a former smoker and has a family history of heart disease. His BMI is 27.5 and blood pressure is 140/90. He is on aspirin and atorvastatin. I recommend lifestyle modifications and increasing his medication regimen.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Lifestyle modification and medication regimen increase",
+            "drug_recommendations": [
+                "Metoprolol",
+                "Losartan"
+            ],
+            "summary": "Patient is at risk for cardiovascular disease and requires aggressive treatment to manage his hypertension."
+        }
+    },
+    {
+        "id": "47cc8271-19e5-4bc9-84ef-f5077642381a",
+        "demographics": {
+            "age": 62,
+            "gender": "Female",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social",
+            "drug_use": "No history",
+            "family_history": "Hypertension on mother's side",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Lisinopril",
+                "Aspirin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 25.8,
+            "blood_pressure": "140/80",
+            "cholesterol_total": null,
+            "triglycerides": null,
+            "hdl": 60,
+            "ldl": 100,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient is a 62-year-old female with a history of hypertension and dyslipidemia. She reports being a former smoker and consumes alcohol socially. The patient is on Lisinopril and Aspirin for her hypertension and high cholesterol. Her current BMI is 25.8 and her blood pressure is within normal limits. This patient requires further management for her diabetes risk and follow-up on her lipid profile.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Continue current medications, adjust as needed. Recommend further testing for lipid profile and diabetes risk.",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Metformin"
+            ],
+            "summary": "Patient requires ongoing management for hypertension, dyslipidemia, and diabetes risk."
+        }
+    },
+    {
+        "id": "33fe74d9-44cc-4093-a058-0a6802efa3d8",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social",
+            "drug_use": "None",
+            "family_history": "Father had hypertension",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Lisinopril",
+                "Amlodipine"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 40,
+            "ldl": 120,
+            "hba1c": 6.2,
+            "glucose": 110,
+            "insulin": 3.5,
+            "c_peptide": 0.8
+        },
+        "clinical_note": "Patient is a 45-year-old male with a history of hypertension and former smoking. He is on Lisinopril and Amlodipine. His blood pressure is 140/90, cholesterol is 220, and triglycerides are 150. This encounter is for a routine check-up.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Continue Lisinopril and Amlodipine, monitor blood pressure and cholesterol levels",
+            "drug_recommendations": [
+                "Metoprolol",
+                "Atorvastatin"
+            ],
+            "summary": "Patient's hypertension is well-controlled, but needs closer monitoring of cholesterol and triglycerides levels."
+        }
+    },
+    {
+        "id": "20378e60-8bd5-4ac7-8271-b09131a3acab",
+        "demographics": {
+            "age": 62,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": true,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Socially",
+            "drug_use": "None",
+            "family_history": "Father had heart disease, mother had diabetes",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Atorvastatin 20mg",
+                "Amlodipine 10mg"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 40,
+            "ldl": 180,
+            "hba1c": 6.2,
+            "glucose": 120,
+            "insulin": 5.0,
+            "c_peptide": 2.0
+        },
+        "clinical_note": "Patient presented with a 3-day history of chest pain and shortness of breath. ECG and troponin levels were elevated, indicative of a myocardial infarction. BP is 140/90, BMI is 29.5, and cholesterol levels are slightly elevated. Patient has a history of hypertension and heart disease, and is a former smoker. No signs of diabetes or kidney disease. Prescribed aspirin, nitroglycerin, and instructed to follow a low-sodium diet.",
+        "targets": {
+            "diagnosis": "Acute Myocardial Infarction (AMI) with hypertension and hyperlipidemia",
+            "treatment_plan": "Hospitalization for further management, nitroglycerin, aspirin, atenolol and low dose aspirin.  Follow-up with primary care physician in 7 days.  Consider lipid-lowering therapy (statins).",
+            "drug_recommendations": [
+                "Atenolol 25mg",
+                "Aspirin 81mg",
+                "Simvastatin 20mg"
+            ],
+            "summary": "Patient diagnosed with AMI, hypertension, and hyperlipidemia. Prescribed nitroglycerin, aspirin, and instructed to follow a low-sodium diet. Treatment plan includes hospitalization for further management and follow-up with primary care physician in 7 days."
+        }
+    },
+    {
+        "id": "0803e2af-e2a8-4231-82a9-4b444adf54e6",
+        "demographics": {
+            "age": 52,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "No",
+            "family_history": "Father had heart disease at 55",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 50,
+            "ldl": 160,
+            "hba1c": 8.2,
+            "glucose": 140,
+            "insulin": 5.0,
+            "c_peptide": 2.5
+        },
+        "clinical_note": "Patient with a 10-year history of type 2 diabetes and hypertension presents with shortness of breath. Medications include metformin and lisinopril. Blood pressure is elevated at 140/90. Cholesterol is mildly elevated at 220. HbA1c is at 8.2, and fasting glucose is 140. Treatment plan includes optimization of diabetes medications and lifestyle modifications.",
+        "targets": {
+            "diagnosis": "Type 2 Diabetes Mellitus, Hypertension",
+            "treatment_plan": "Optimize medications, lifestyle modifications",
+            "drug_recommendations": [
+                "Pioglitazone",
+                "Amlodipine"
+            ],
+            "summary": "Manage diabetes and hypertension to prevent cardiovascular complications."
+        }
+    },
+    {
+        "id": "73603502-7dd8-45a8-bf8d-44b85152e478",
+        "demographics": {
+            "age": 62,
+            "gender": "Male",
+            "ethnicity": "White"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "No",
+            "family_history": "Father had hypertension and diabetes",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Ramipril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 30.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 250,
+            "triglycerides": 220,
+            "hdl": 60,
+            "ldl": 180,
+            "hba1c": 8.2,
+            "glucose": 220,
+            "insulin": 20.0,
+            "c_peptide": 4.5
+        },
+        "clinical_note": "The patient presented with hypertension and diabetes. He has a history of smoking and moderate alcohol consumption. His BMI is 30.5 and blood pressure is 140/90. He is on Metformin and Ramipril.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes",
+            "treatment_plan": "Lifestyle modifications, including diet and exercise. Consider statin therapy to lower LDL and triglycerides.",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Metformin",
+                "Ramipril"
+            ],
+            "summary": "This patient requires comprehensive management of hypertension and diabetes, including lifestyle modifications and pharmacological therapy to lower cholesterol and triglycerides."
+        }
+    },
+    {
+        "id": "ac38682d-0f4e-4cc4-8137-5064eb5a8029",
+        "demographics": {
+            "age": 42,
+            "gender": "Female",
+            "ethnicity": "Hispanic or Latino"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinking",
+            "drug_use": "Recreational, in the past",
+            "family_history": "Mother had diabetes and high blood pressure",
+            "allergies": [
+                "Penicillin",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Amlodipine",
+                "Atorvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 30.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 250,
+            "hdl": 50,
+            "ldl": 180,
+            "hba1c": 8.2,
+            "glucose": 180,
+            "insulin": 12.5,
+            "c_peptide": 2.1
+        },
+        "clinical_note": "Patient is a 42-year-old Hispanic female with a history of hypertension, diabetes, and hyperlipidemia. She is a former smoker and reports social drinking. Her blood pressure is elevated at 140/90 mmHg, and her HbA1c is 8.2%. She is currently taking metformin, amlodipine, and atorvastatin. She has a family history of diabetes and hypertension. I recommend adjusting her medications and referring her to a cardiologist for further evaluation.",
+        "targets": {
+            "diagnosis": "Hypertension, Diabetes, Hyperlipidemia",
+            "treatment_plan": "Medication adjustment and referral to cardiologist",
+            "drug_recommendations": [
+                "lisinopril",
+                "glyburide",
+                "ezetimibe"
+            ],
+            "summary": "Patient requires medication adjustment and referral to cardiologist for further evaluation"
+        }
+    },
+    {
+        "id": "62ec66c4-b550-4ac9-9a73-511e88dc0d56",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Mother has diabetes",
+            "allergies": [
+                "Penicillin",
+                "Nuts"
+            ],
+            "current_medications": [
+                "Amlodipine",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "130/80",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 40,
+            "ldl": 180,
+            "hba1c": null,
+            "glucose": 90,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "The patient is a 42-year-old Caucasian male with a history of hypertension and former smoking status. His blood pressure was found to be elevated at 130/80 mmHg, but within a normal range. He is on Amlodipine and Lisinopril for blood pressure control.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Monitor blood pressure, continue Amlodipine and Lisinopril",
+            "drug_recommendations": [
+                "Atenolol",
+                "Metformin"
+            ],
+            "summary": "The patient requires ongoing monitoring of his blood pressure and management of his hypertension through lifestyle changes and medication adherence."
+        }
+    },
+    {
+        "id": "1b4cb97b-fd82-4f76-a9f8-260526077218",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Socially",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Penicillin",
+                "Sulfa"
+            ],
+            "current_medications": [
+                "Amlodipine",
+                "Atorvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "130/80",
+            "cholesterol_total": null,
+            "triglycerides": 250,
+            "hdl": 70,
+            "ldl": 190,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient is a 42-year-old male with a history of hypertension. He presents with elevated LDL levels and a BMI of 29.5. His family history is significant for heart disease in his father. I recommend statin therapy to manage his cholesterol levels and lifestyle modifications to optimize his cardiovascular health.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Statin therapy and lifestyle modifications",
+            "drug_recommendations": [
+                "Amlodipine",
+                "Atorvastatin"
+            ],
+            "summary": "Patient is at risk for cardiovascular disease due to hypertension and elevated LDL levels. Statin therapy and lifestyle modifications are recommended to manage these conditions."
+        }
+    },
+    {
+        "id": "f17824a0-9127-455f-83bf-4c456947dc05",
+        "demographics": {
+            "age": 67,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "No",
+            "family_history": "Father had heart disease, Mother had diabetes",
+            "allergies": [
+                "Penicillin",
+                "Latex"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Atorvastatin",
+                "Aspirin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 60,
+            "ldl": 140,
+            "hba1c": 7.5,
+            "glucose": 130,
+            "insulin": 8.0,
+            "c_peptide": 2.0
+        },
+        "clinical_note": "Patient is a 67-year-old male with a history of hypertension and diabetes. He is a former smoker and consumes alcohol socially. His lab results show elevated cholesterol and triglycerides. He is currently taking metformin, atorvastatin, and aspirin. A cardiology consult is recommended to further evaluate his heart disease risk.",
+        "targets": {
+            "diagnosis": "Hypertension, Diabetes",
+            "treatment_plan": "Optimize medications, Lifestyle changes (diet, exercise, stress management)",
+            "drug_recommendations": [
+                "Losartan (Hypertension)",
+                "Metformin (Diabetes)",
+                "Atorvastatin (Hyperlipidemia)"
+            ],
+            "summary": "Patient requires optimization of medications and lifestyle changes to manage his hypertension and diabetes."
+        }
+    },
+    {
+        "id": "f0b88eb6-adc1-4e27-82a9-60beb317294b",
+        "demographics": {
+            "age": 52,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "Marijuana use in the past",
+            "family_history": "Father had heart disease and hypertension",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Amlodipine 10mg daily",
+                "Atorvastatin 20mg daily"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "130/80",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 40,
+            "ldl": 160,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient is a 52-year-old male with a history of hypertension. He has been taking Amlodipine 10mg daily for the past year and has shown significant improvement in his blood pressure. His cholesterol levels are elevated, and he has been prescribed Atorvastatin 20mg daily. He denies any symptoms of heart disease or diabetes. He is a former smoker and social drinker. His family history is significant for heart disease in his father.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Continue Amlodipine and Atorvastatin. Schedule a follow-up appointment in 3 months.",
+            "drug_recommendations": [
+                "Amlodipine 10mg daily",
+                "Atorvastatin 20mg daily"
+            ],
+            "summary": "The patient requires ongoing management of his hypertension and elevated cholesterol levels."
+        }
+    },
+    {
+        "id": "82d19940-18a6-4538-b6af-73453fe3e121",
+        "demographics": {
+            "age": 58,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": true,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "None",
+            "family_history": "Mother had heart disease",
+            "allergies": [
+                "Penicillin",
+                "Latex"
+            ],
+            "current_medications": [
+                "Lisinopril",
+                "Metformin",
+                "Atorvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": null,
+            "triglycerides": 230,
+            "hdl": 60,
+            "ldl": 120,
+            "hba1c": 7.2,
+            "glucose": 160,
+            "insulin": 5.0,
+            "c_peptide": 2.5
+        },
+        "clinical_note": "Patient is a 58-year-old male with a history of hypertension, heart disease, and diabetes. He is a former smoker and has a family history of heart disease. His current medications include lisinopril, metformin, and atorvastatin. His lab results show a BMI of 28.5 and elevated LDL and triglycerides.",
+        "targets": {
+            "diagnosis": "Hypertension, Heart Disease, Diabetes",
+            "treatment_plan": "Continue current medications and lifestyle modifications. Consider further testing for coronary artery disease.",
+            "drug_recommendations": [
+                "Aspirin",
+                "Beta blockers"
+            ],
+            "summary": "Patient requires ongoing management of comorbidities and lifestyle modifications to prevent progression of disease."
+        }
+    },
+    {
+        "id": "db59ebe6-274c-4ff4-ba6c-b5ed8366a96d",
+        "demographics": {
+            "age": 57,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social Drinker",
+            "drug_use": "None",
+            "family_history": "Mother had breast cancer",
+            "allergies": [
+                "Penicillin",
+                "Latex"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Atorvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 32.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 240,
+            "triglycerides": 250,
+            "hdl": 50,
+            "ldl": 180,
+            "hba1c": 7.5,
+            "glucose": 200,
+            "insulin": 20.0,
+            "c_peptide": 4.5
+        },
+        "clinical_note": "Patient is a 57-year-old male with a history of hypertension, diabetes, and former smoking status. He has been taking Metformin and Atorvastatin for his conditions. His current lab results show elevated cholesterol, triglycerides, and LDL levels, as well as high HbA1c and glucose levels. He will need to follow a strict diet and exercise regimen to manage his conditions, and we will need to monitor his lab results closely.",
+        "targets": {
+            "diagnosis": "Diabetes Mellitus Type 2, Hypertension",
+            "treatment_plan": "Medication management, Lifestyle modification",
+            "drug_recommendations": [
+                "Metformin",
+                "Atorvastatin",
+                "Lisinopril"
+            ],
+            "summary": "Patient requires close monitoring of lab results and lifestyle modification to manage his conditions."
+        }
+    },
+    {
+        "id": "a5adf9da-b065-4d07-a7e5-81751ee037ba",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "White"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinking",
+            "drug_use": "None",
+            "family_history": "Hypertension in father",
+            "allergies": [
+                "Penicillin",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Lisinopril",
+                "Aspirin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 40,
+            "ldl": 160,
+            "hba1c": 6.2,
+            "glucose": 110,
+            "insulin": 5.5,
+            "c_peptide": 2.2
+        },
+        "clinical_note": "Patient is a 45-year-old male with hypertension and a history of smoking. He has been taking Lisinopril and Aspirin, and his blood pressure has been well-controlled. He has a family history of hypertension.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Continue lisinopril and aspirin, and refer to cardiologist for further evaluation.",
+            "drug_recommendations": [
+                "Losartan",
+                "Atorvastatin"
+            ],
+            "summary": "Patient has hypertension and a history of smoking. He is at risk for cardiovascular disease and needs to be closely monitored."
+        }
+    },
+    {
+        "id": "990175cf-6ae2-46d8-a61e-d50d8ce267f3",
+        "demographics": {
+            "age": 62,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social Drinking",
+            "drug_use": "Recreational use in the past",
+            "family_history": "Hypertension and Diabetes",
+            "allergies": [
+                "Peanuts",
+                "Tree Nuts"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.3,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 40,
+            "ldl": 150,
+            "hba1c": 8.5,
+            "glucose": 200,
+            "insulin": 15.0,
+            "c_peptide": 1.2
+        },
+        "clinical_note": "The patient is a 62-year-old male with a history of hypertension and diabetes. He is a former smoker and consumes alcohol socially. His BMI is 28.3, and his blood pressure is elevated at 140/90. His lab results show hyperlipidemia and diabetes. He is currently taking Metformin and Lisinopril. The patient should continue his current medication regimen and follow a healthy diet.",
+        "targets": {
+            "diagnosis": "Uncontrolled Hypertension and Diabetes",
+            "treatment_plan": "Continue current medication regimen, follow a healthy diet, and monitor blood pressure and glucose levels.",
+            "drug_recommendations": [
+                "Metformin",
+                "Lisinopril",
+                "Atorvastatin"
+            ],
+            "summary": "Patient has uncontrolled hypertension and diabetes and needs to continue his current medication regimen and follow a healthy diet."
+        }
+    },
+    {
+        "id": "4c826a1e-17e5-4442-a5f8-7840c69ab203",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Paternal grandfather had heart disease",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Amlodipine"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.9,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 40,
+            "ldl": 140,
+            "hba1c": 7.5,
+            "glucose": 180,
+            "insulin": 16.0,
+            "c_peptide": 3.2
+        },
+        "clinical_note": "Patient presents with a history of hypertension and diabetes, currently on Metformin and Amlodipine. Recent lab results indicate elevated cholesterol and triglycerides. I recommend a further workup to assess cardiovascular risk and consider adding a statin to his regimen.",
+        "targets": {
+            "diagnosis": "Type 2 Diabetes with Hypertension",
+            "treatment_plan": "Optimize current medication regimen, monitor for cardiovascular risk factors, and consider lifestyle modifications.",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Metformin ER"
+            ],
+            "summary": "Patient requires optimization and monitoring of his current medication regimen to manage his type 2 diabetes and hypertension."
+        }
+    },
+    {
+        "id": "6ffb19c4-127f-4c4a-9386-128322a812a4",
+        "demographics": {
+            "age": 58,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social",
+            "drug_use": "None",
+            "family_history": "Hypertension, Diabetes",
+            "allergies": [],
+            "current_medications": [
+                "Lisinopril",
+                "Amlodipine"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 40,
+            "ldl": 150,
+            "hba1c": 5.6,
+            "glucose": 100,
+            "insulin": 8.0,
+            "c_peptide": 2.5
+        },
+        "clinical_note": "Patient presents with hypertension and high cholesterol. Blood pressure is elevated at 140/90 mmHg. Fasting glucose is at the upper limit of normal at 100 mg/dL.",
+        "targets": {
+            "diagnosis": "Hypertension, Hyperlipidemia",
+            "treatment_plan": "Lifestyle modification, Medication adjustment",
+            "drug_recommendations": [
+                "Metformin",
+                "Rosuvastatin"
+            ],
+            "summary": "Patient requires lifestyle modification and medication adjustment to manage hypertension and hyperlipidemia."
+        }
+    },
+    {
+        "id": "2fd4f6a5-4d14-409e-b2b3-d2503e13ddd3",
+        "demographics": {
+            "age": 55,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Socially",
+            "drug_use": "None",
+            "family_history": "Hypertension and diabetes on mother's side",
+            "allergies": [
+                "Penicillin",
+                "Ibuprofen"
+            ],
+            "current_medications": [
+                "Metformin 500mg BD",
+                "Atorvastatin 20mg QD"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 200,
+            "hdl": 60,
+            "ldl": 160,
+            "hba1c": 7.5,
+            "glucose": 180,
+            "insulin": 10.5,
+            "c_peptide": 3.2
+        },
+        "clinical_note": "Patient presents with hypertension and type 2 diabetes. He is a former smoker and has a family history of these conditions. His lab results show elevated cholesterol and triglycerides. He is currently on metformin and atorvastatin. I recommend lifestyle modifications and possibly initiating sulfonylurea.",
+        "targets": {
+            "diagnosis": "Hypertension and Type 2 Diabetes",
+            "treatment_plan": "Lifestyle modifications, medication adjustment",
+            "drug_recommendations": [
+                "Sulfonylurea",
+                "Aspirin"
+            ],
+            "summary": "Patient requires closer monitoring of glucose and lipid profiles."
+        }
+    },
+    {
+        "id": "4651693d-3c95-4211-a516-02494e4399bf",
+        "demographics": {
+            "age": 52,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "No history",
+            "family_history": "Father had heart disease, mother had diabetes",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Amlodipine",
+                "Aspirin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 32.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 245,
+            "triglycerides": 170,
+            "hdl": 60,
+            "ldl": 160,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "The patient is a 52-year-old male with a history of hypertension and smoking. His family history is notable for a father with heart disease and a mother with diabetes. He currently takes Amlodipine and Aspirin. His BMI is 32.5, and his blood pressure is 140/90. His cholesterol is elevated at 245, with an LDL of 160. He will be referred to cardiology for further evaluation.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Continue Amlodipine and Aspirin, refer to cardiology for further evaluation",
+            "drug_recommendations": [
+                "Losartan",
+                "Atorvastatin"
+            ],
+            "summary": "The patient will be referred to cardiology for further evaluation and management of his hypertension."
+        }
+    },
+    {
+        "id": "456df8c2-87d6-41cc-be57-83bd8e956840",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Penicillin",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 27.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": null,
+            "triglycerides": 180,
+            "hdl": 60,
+            "ldl": 130,
+            "hba1c": 7.2,
+            "glucose": 160,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient presents with hypertension and diabetes. BP is elevated at 140/90. Fasting glucose is 160 mg/dL. Metformin and lisinopril are continued. Need to follow up in 2 weeks.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes",
+            "treatment_plan": "Continue metformin and lisinopril. Follow up in 2 weeks.",
+            "drug_recommendations": [
+                "Metformin",
+                "Lisinopril",
+                "Atorvastatin"
+            ],
+            "summary": "Patient requires continued management for hypertension and diabetes."
+        }
+    },
+    {
+        "id": "d5bb4c00-fd35-4c31-be52-748fa32c6b38",
+        "demographics": {
+            "age": 65,
+            "gender": "Male",
+            "ethnicity": "White"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": true,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate drinking",
+            "drug_use": "Cannabis (5 years ago)",
+            "family_history": "Mother with diabetes, father with heart disease",
+            "allergies": [
+                "Peanut allergy"
+            ],
+            "current_medications": [
+                "Metoprolol 50mg/day",
+                "Lisinopril 10mg/day"
+            ]
+        },
+        "lab_results": {
+            "bmi": 30.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 250,
+            "hdl": 60,
+            "ldl": 180,
+            "hba1c": 7.5,
+            "glucose": 160,
+            "insulin": 6.0,
+            "c_peptide": 1.8
+        },
+        "clinical_note": "Patient with hypertension, heart disease, and diabetes. Recent hospitalization for acute myocardial infarction. High BMI and elevated cholesterol levels. Current medications include Metoprolol and Lisinopril. Patient is a former smoker and has a history of moderate drinking. Family history of diabetes and heart disease.",
+        "targets": {
+            "diagnosis": "Hypertension, Heart Disease, Diabetes",
+            "treatment_plan": "Continue current medications, lifestyle changes including diet and exercise",
+            "drug_recommendations": [
+                "Statins to lower cholesterol",
+                "ACE inhibitors for blood pressure control"
+            ],
+            "summary": "Patient with multiple comorbidities requiring ongoing management of diabetes, hypertension, and heart disease."
+        }
+    },
+    {
+        "id": "2c9bc457-76c6-4a47-b10f-96fa1032d637",
+        "demographics": {
+            "age": 62,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Penicillin",
+                "Latex"
+            ],
+            "current_medications": [
+                "Lisinopril",
+                "Aspirin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 50,
+            "ldl": 160,
+            "hba1c": 5.5,
+            "glucose": 100,
+            "insulin": 8.0,
+            "c_peptide": 2.5
+        },
+        "clinical_note": "Patient presents with hypertension and hyperlipidemia. Current medications include Lisinopril and Aspirin. Family history is significant for heart disease. Patient has a history of smoking but quit 10 years ago. Physical exam is notable for a blood pressure of 140/90. Further investigation is warranted to determine the cause of the patient's lipid profile.",
+        "targets": {
+            "diagnosis": "Hypertension and Hyperlipidemia",
+            "treatment_plan": "Continue current medications and lifestyle modifications. Schedule follow-up appointment in 3 months.",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Niacin"
+            ],
+            "summary": "Patient has hypertension and hyperlipidemia. Treatment plan includes statins and lifestyle modifications."
+        }
+    },
+    {
+        "id": "9bed64b5-2b6a-40a8-bf0e-edfc6d99dc86",
+        "demographics": {
+            "age": 42,
+            "gender": "Female",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social",
+            "drug_use": "None",
+            "family_history": "Mother had breast cancer",
+            "allergies": [
+                "Penicillin",
+                "Latex"
+            ],
+            "current_medications": [
+                "Losartan",
+                "Aspirin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "150/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 50,
+            "ldl": 140,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient is a 42-year-old female with a history of hypertension and hyperlipidemia. She has been on Losartan and Aspirin for 5 years. Her blood pressure is elevated at 150/90. I will prescribe a statin to manage her cholesterol levels.",
+        "targets": {
+            "diagnosis": "Hypertension with Hyperlipidemia",
+            "treatment_plan": "Lipid profile management and blood pressure control",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Metoprolol"
+            ],
+            "summary": "Patient requires medication adjustments to manage hypertension and hyperlipidemia"
+        }
+    },
+    {
+        "id": "c38d63f8-4f9d-47b2-8453-c31e77c816d8",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Occasional",
+            "drug_use": "None",
+            "family_history": "Mother had hypertension",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Lisinopril",
+                "Atorvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.45,
+            "blood_pressure": "130/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 50,
+            "ldl": 150,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "35-year-old male with a history of hypertension presents with complaint of shortness of breath. ECG shows left ventricular hypertrophy. Suggests echocardiogram and further evaluation.",
+        "targets": {
+            "diagnosis": "Hypertensive Heart Disease",
+            "treatment_plan": "Medication management and lifestyle modification",
+            "drug_recommendations": [
+                "Losartan",
+                "Metoprolol"
+            ],
+            "summary": "Patient with a history of hypertension requiring further evaluation and management"
+        }
+    },
+    {
+        "id": "d01ea8e2-e58e-433d-af55-e42c26b3a8e9",
+        "demographics": {
+            "age": 67,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "No history",
+            "family_history": "Father had hypertension",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 30.0,
+            "blood_pressure": "140/90",
+            "cholesterol_total": null,
+            "triglycerides": 150,
+            "hdl": 40,
+            "ldl": 100,
+            "hba1c": 8.5,
+            "glucose": 180,
+            "insulin": 10.5,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient is a 67-year-old Caucasian male with a history of hypertension and diabetes. He has a BMI of 30 and a blood pressure of 140/90. His lipids are slightly elevated with an LDL of 100. He is currently taking Metformin and Lisinopril. I advise starting him on a statin to lower his LDL and discuss the possibility of starting insulin.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes",
+            "treatment_plan": "Lifestyle modifications and medication adjustments",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Insulin"
+            ],
+            "summary": "Patient needs to work on weight loss and increasing physical activity."
+        }
+    },
+    {
+        "id": "970f3c2f-0f02-492e-9cd9-2a2841139a69",
+        "demographics": {
+            "age": 62,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Never",
+            "alcohol_consumption": "Social",
+            "drug_use": "None",
+            "family_history": "Hypertension on mother's side",
+            "allergies": [
+                "Peanuts"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 25.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 50,
+            "ldl": 170,
+            "hba1c": 8.2,
+            "glucose": 130,
+            "insulin": 5.0,
+            "c_peptide": 3.0
+        },
+        "clinical_note": "Patient presents with hypertension and diabetes, with a family history of hypertension on the mother's side. He has a BMI of 25.5, and his lab results show elevated cholesterol and triglycerides, with a HbA1c of 8.2. I recommend starting him on a more aggressive treatment plan, including a statin and a diuretic to manage his blood pressure. I also recommend regular monitoring of his lab results and lifestyle changes such as a healthy diet and regular exercise.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes",
+            "treatment_plan": "Aggressive treatment with medication and lifestyle changes",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Lisinopril",
+                "Metformin"
+            ],
+            "summary": "Patient requires aggressive treatment for hypertension and diabetes, with a focus on lifestyle changes and regular monitoring of lab results."
+        }
+    },
+    {
+        "id": "a28c1a21-73c5-4942-a7df-2490baa1c978",
+        "demographics": {
+            "age": 72,
+            "gender": "Female",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Penicillin",
+                "Sulfa"
+            ],
+            "current_medications": [
+                "Aspirin",
+                "Metoprolol"
+            ]
+        },
+        "lab_results": {
+            "bmi": 27.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 50,
+            "ldl": 180,
+            "hba1c": 5.6,
+            "glucose": 100,
+            "insulin": 5.2,
+            "c_peptide": 1.8
+        },
+        "clinical_note": "Patient presented with symptoms of chest pain. Blood work reveals elevated LDL and triglycerides. Diagnosis of high cholesterol confirmed. Treatment plan includes medication adjustment and lifestyle changes. Clinical Note: Patient is a 72-year-old female with a history of hypertension and a family history of heart disease. She is a former smoker but does not currently use tobacco products. Her BMI is 27.5, indicating she is overweight. Her blood pressure is elevated at 140/90. Her cholesterol panel shows elevated LDL and triglycerides.",
+        "targets": {
+            "diagnosis": "Hyperlipidemia",
+            "treatment_plan": "Medication adjustment and lifestyle changes",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Fibrate"
+            ],
+            "summary": "Patient is diagnosed with high cholesterol and will require medication adjustment and lifestyle changes."
+        }
+    },
+    {
+        "id": "75aa5df0-163d-4371-aa4c-2ef0a904acf1",
+        "demographics": {
+            "age": 56,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "No recreational drug use",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Atorvastatin",
+                "Metformin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 27.1,
+            "blood_pressure": "140/90 mmHg",
+            "cholesterol_total": 220,
+            "triglycerides": 200,
+            "hdl": 50,
+            "ldl": 130,
+            "hba1c": 8.5,
+            "glucose": 250,
+            "insulin": 10.0,
+            "c_peptide": 2.5
+        },
+        "clinical_note": "The patient is a 56-year-old male with a history of hypertension and diabetes. He has a BMI of 27.1 and has been taking Atorvastatin and Metformin. His blood pressure is 140/90 mmHg and his HbA1c is 8.5. He reports a history of moderate alcohol consumption and no recreational drug use. He has allergies to peanuts and shellfish. The patient should continue on his current medications and have regular follow-ups to monitor his blood pressure and blood glucose levels.",
+        "targets": {
+            "diagnosis": "Type 2 Diabetes Mellitus and Hypertension",
+            "treatment_plan": "Continue on current medications and have regular follow-ups.",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Metformin",
+                "Losartan"
+            ],
+            "summary": "The patient has a history of hypertension and diabetes and should continue on his current medications and have regular follow-ups."
+        }
+    },
+    {
+        "id": "68e34f4f-f8b8-4c5c-a713-149b73713f97",
+        "demographics": {
+            "age": 62,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Socially",
+            "drug_use": "No history",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Atorvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 30.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 170,
+            "hdl": 60,
+            "ldl": 150,
+            "hba1c": 8.2,
+            "glucose": 220,
+            "insulin": 15.5,
+            "c_peptide": 3.2
+        },
+        "clinical_note": "This 62-year-old male with hypertension and diabetes presented with symptoms of shortness of breath and chest pain. He has a history of smoking but is currently not smoking. His blood pressure is elevated at 140/90, and his fasting glucose is elevated at 220. His HbA1c is also elevated at 8.2. He is currently taking Metformin and Atorvastatin for his diabetes and high cholesterol, respectively. His family history is significant for a father with heart disease.",
+        "targets": {
+            "diagnosis": "Acute Coronary Syndrome",
+            "treatment_plan": "Management of Acute Coronary Syndrome",
+            "drug_recommendations": [
+                "Aspirin",
+                "Clopidogrel",
+                "Metformin",
+                "Atorvastatin"
+            ],
+            "summary": "This patient requires immediate medical attention for his symptoms of shortness of breath and chest pain. He requires aggressive management of his hypertension, diabetes, and high cholesterol."
+        }
+    },
+    {
+        "id": "32b7b26e-dde6-4d50-bed1-bd05e3554c4a",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social",
+            "drug_use": "None",
+            "family_history": "Father had heart attack at 55",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Lisinopril 20mg daily"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 40,
+            "ldl": 150,
+            "hba1c": 5.8,
+            "glucose": 120,
+            "insulin": 10.0,
+            "c_peptide": 4.0
+        },
+        "clinical_note": "Patient presents with hypertension and elevated cholesterol. Recommending lifestyle changes and monitoring blood pressure.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Lifestyle modifications, antihypertensive medication",
+            "drug_recommendations": [
+                "Lisinopril",
+                "Simvastatin"
+            ],
+            "summary": "Patient with hypertension and elevated cholesterol, requires monitoring and treatment"
+        }
+    },
+    {
+        "id": "cc49ebd5-666e-42ec-b8f5-fb5b12e2fc2c",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "White"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social",
+            "drug_use": "None",
+            "family_history": "Mother had hypertension",
+            "allergies": [
+                "Penicillin",
+                "Nuts"
+            ],
+            "current_medications": [
+                "Amlodipine 10mg",
+                "Atenolol 50mg"
+            ]
+        },
+        "lab_results": {
+            "bmi": 27.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 240,
+            "triglycerides": 250,
+            "hdl": 60,
+            "ldl": 180,
+            "hba1c": 6.5,
+            "glucose": 120,
+            "insulin": 10.0,
+            "c_peptide": 5.0
+        },
+        "clinical_note": "Patient presents with elevated blood pressure and high cholesterol. History of smoking and family history of hypertension. Currently taking Amlodipine and Atenolol.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Lifestyle modification and medication adjustment.",
+            "drug_recommendations": [
+                "Aspirin 81mg",
+                "Rosuvastatin 20mg"
+            ],
+            "summary": "Patient needs to reduce sodium intake and increase physical activity. Medication adjustment may be necessary in 3 months."
+        }
+    },
+    {
+        "id": "9e22222d-ae4f-4d05-9740-05907ef879ad",
+        "demographics": {
+            "age": 62,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Socially",
+            "drug_use": "None",
+            "family_history": "Mother had hypertension and father had heart disease",
+            "allergies": [
+                "Penicillin",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Metformin 500mg",
+                "Amlodipine 10mg"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 240,
+            "triglycerides": 250,
+            "hdl": 40,
+            "ldl": 180,
+            "hba1c": 7.5,
+            "glucose": 220,
+            "insulin": 10.0,
+            "c_peptide": 2.5
+        },
+        "clinical_note": "Pt presents with poorly controlled hypertension and diabetes. Patient is a 62-yr-old male with a family history of hypertension and heart disease. He has a BMI of 28.5 and a blood pressure of 140/90. Lab results show elevated cholesterol and triglycerides. The patient is on Metformin 500mg and Amlodipine 10mg. We recommend starting a statin and adjusting the patient's medication regimen to better control his blood pressure and diabetes.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes",
+            "treatment_plan": "Adjust medication regimen, start statin, lifestyle modifications",
+            "drug_recommendations": [
+                "Atorvastatin 80mg",
+                "Metformin 1000mg",
+                "Lisinopril 20mg"
+            ],
+            "summary": "The patient requires a comprehensive treatment plan to manage his hypertension and diabetes."
+        }
+    },
+    {
+        "id": "d24b2b6e-e4f2-4465-9a50-214250e4b45f",
+        "demographics": {
+            "age": 55,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": true,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "Never used recreational drugs",
+            "family_history": "Father had heart disease at 60",
+            "allergies": [
+                "Penicillin",
+                "Sulfa"
+            ],
+            "current_medications": [
+                "Metoprolol 50mg twice daily",
+                "Aspirin 81mg daily"
+            ]
+        },
+        "lab_results": {
+            "bmi": 27.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": null,
+            "triglycerides": 150,
+            "hdl": 45,
+            "ldl": 120,
+            "hba1c": null,
+            "glucose": 100,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient presents with hypertension and a history of heart disease. BP 140/90, BMI 27.5. Current medications include Metoprolol and Aspirin. Recommendations include increasing physical activity and dietary changes for weight loss. Follow-up appointment in 6 weeks to reassess BP and lipid profiles.",
+        "targets": {
+            "diagnosis": "Hypertension and Heart Disease",
+            "treatment_plan": "Medication adjustment and lifestyle changes",
+            "drug_recommendations": [
+                "Amlodipine 10mg daily",
+                "Simvastatin 20mg daily"
+            ],
+            "summary": "Hypertensive and at risk for heart disease. Recommended treatment includes medication adjustment and lifestyle changes."
+        }
+    },
+    {
+        "id": "ced5701f-12bb-4a21-831b-046b2ff67dea",
+        "demographics": {
+            "age": 55,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had hypertension at 60",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Metoprolol"
+            ]
+        },
+        "lab_results": {
+            "bmi": 27.5,
+            "blood_pressure": "145/90",
+            "cholesterol_total": 220,
+            "triglycerides": 130,
+            "hdl": 40,
+            "ldl": 140,
+            "hba1c": 5.6,
+            "glucose": 120,
+            "insulin": 8.5,
+            "c_peptide": 1.2
+        },
+        "clinical_note": "Patient presented with symptoms of hypertension. Current medications include Metoprolol. Lab results indicate high LDL and triglycerides levels.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Medication adjustment and lifestyle changes",
+            "drug_recommendations": [
+                "Amlodipine"
+            ],
+            "summary": "Patient requires management of hypertension."
+        }
+    },
+    {
+        "id": "1fcf46fa-6cc5-4dd7-9ea5-fd8114168922",
+        "demographics": {
+            "age": 62,
+            "gender": "Male",
+            "ethnicity": "White"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Lisinopril",
+                "Atorvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": null,
+            "triglycerides": null,
+            "hdl": null,
+            "ldl": 150,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "The patient is a 62-year-old white male with a history of hypertension, presented with complaints of chest pain. He has a family history of heart disease and is a former smoker. His current medications include Lisinopril and Atorvastatin. His BMI is 28.5 and blood pressure is 140/90. Further evaluation is recommended.",
+        "targets": {
+            "diagnosis": "Unstable Angina",
+            "treatment_plan": "Aggressive management of hypertension and hyperlipidemia, possibly including coronary angiography.",
+            "drug_recommendations": [
+                "Nitroglycerin",
+                "Aspirin"
+            ],
+            "summary": "High-risk patient with unstable angina, requires urgent medical attention."
+        }
+    },
+    {
+        "id": "de370a45-40fd-4272-ab00-890a071389f0",
+        "demographics": {
+            "age": 57,
+            "gender": "Female",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father has hypertension, mother has diabetes",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 32.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 200,
+            "hdl": 40,
+            "ldl": 180,
+            "hba1c": 8.2,
+            "glucose": 200,
+            "insulin": 15.0,
+            "c_peptide": 3.5
+        },
+        "clinical_note": "Patient is a 57-year-old female with a history of hypertension and diabetes. She is a former smoker and has a family history of hypertension and diabetes. She is currently taking metformin and lisinopril. Her lab results show elevated cholesterol and triglycerides, as well as high blood pressure. I recommend starting her on a statin and increasing her lisinopril dose.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes",
+            "treatment_plan": "Medication adjustment and lifestyle modification",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Increase lisinopril dose"
+            ],
+            "summary": "Patient is at high risk for cardiovascular disease and should be closely monitored."
+        }
+    },
+    {
+        "id": "cde2b82b-3f88-435f-8735-be71c2047d95",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Peanuts"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 32.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 200,
+            "triglycerides": 150,
+            "hdl": 50,
+            "ldl": 120,
+            "hba1c": 7.5,
+            "glucose": 180,
+            "insulin": 10.0,
+            "c_peptide": 2.0
+        },
+        "clinical_note": "Patient presents with hypertension and diabetes. Blood work reveals elevated cholesterol and triglycerides. Medications adjusted accordingly.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes Mellitus",
+            "treatment_plan": "Continue Metformin and Lisinopril. Adjust diet and exercise for weight loss.",
+            "drug_recommendations": [
+                "Aspirin for heart health",
+                "Statin for cholesterol management"
+            ],
+            "summary": "Patient needs to manage blood pressure and glucose levels. Medications adjusted and diet recommendations given."
+        }
+    },
+    {
+        "id": "aba052dc-2d50-45ba-82f1-3a0977ae4687",
+        "demographics": {
+            "age": 62,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "None",
+            "family_history": "Mother had diabetes",
+            "allergies": [
+                "Peanuts"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 32.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 60,
+            "ldl": 150,
+            "hba1c": 8.5,
+            "glucose": 200,
+            "insulin": 6.0,
+            "c_peptide": 2.5
+        },
+        "clinical_note": "Patient presents with hypertension, diabetes, and hyperlipidemia. History of smoking and moderate alcohol consumption. Medications include Metformin and Lisinopril. Current lab results show elevated blood glucose and HbA1c levels. Recommend lifestyle changes and adjustments to current medication regimen.",
+        "targets": {
+            "diagnosis": "Type 2 Diabetes with Hypertension and Hyperlipidemia",
+            "treatment_plan": "Lifestyle modifications, adjustments to current medication regimen, and monitoring of blood glucose and HbA1c levels.",
+            "drug_recommendations": [
+                "Statins",
+                "ACE Inhibitors"
+            ],
+            "summary": "Patient requires comprehensive management of diabetes, hypertension, and hyperlipidemia."
+        }
+    },
+    {
+        "id": "b5b73105-44dc-4eee-81c5-78329dcbbdfa",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Socially",
+            "drug_use": "No",
+            "family_history": "Father had a heart attack at 58, Mother had breast cancer at 45",
+            "allergies": [
+                "Peanut allergy"
+            ],
+            "current_medications": [
+                "Atenolol 50mg daily",
+                "Simvastatin 40mg daily"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": null,
+            "triglycerides": 170,
+            "hdl": 50,
+            "ldl": 120,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient is a 42-year-old male with a history of hypertension. He reports being a former smoker and consumes alcohol socially. His blood pressure is elevated, but his glucose and HbA1c levels are within normal range. He is currently taking Atenolol and Simvastatin. I will counsel him on lifestyle modifications and schedule a follow-up appointment in 3 months.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Lifestyle modifications, Medication adjustment if needed",
+            "drug_recommendations": [
+                "Lisinopril 20mg daily",
+                "Aspirin 81mg daily"
+            ],
+            "summary": "Patient is at risk for cardiovascular disease due to hypertension and high triglycerides. Treatment plan includes medication adjustment and lifestyle modifications."
+        }
+    },
+    {
+        "id": "56c7eb67-5c54-4d62-a4c3-1742e62c2043",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "Never",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Amlodipine"
+            ]
+        },
+        "lab_results": {
+            "bmi": 33.2,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 240,
+            "triglycerides": 350,
+            "hdl": 60,
+            "ldl": 190,
+            "hba1c": 9.5,
+            "glucose": 220,
+            "insulin": 20.0,
+            "c_peptide": 5.6
+        },
+        "clinical_note": "The patient has a history of hypertension and diabetes. Blood pressure is elevated at 140/90. Fasting glucose is elevated at 220. HbA1c is 9.5. Cholesterol is also a concern with a total of 240 and LDL of 190. The patient is a former smoker and consumes alcohol socially. Medications include Metformin and Amlodipine. The patient will need to be monitored closely for cardiovascular risk factors and possible kidney disease.",
+        "targets": {
+            "diagnosis": "Hypertension, Diabetes, High Cholesterol",
+            "treatment_plan": "Lifestyle modifications, Medications as needed",
+            "drug_recommendations": [
+                "Amlodipine",
+                "Metformin",
+                "Statins"
+            ],
+            "summary": "The patient requires aggressive management of cardiovascular risk factors and possible kidney disease."
+        }
+    },
+    {
+        "id": "593c9fae-1fd0-4a2e-88ca-ef4c2b2cfec5",
+        "demographics": {
+            "age": 58,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social",
+            "drug_use": "No history",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Penicillin",
+                "Latex"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril",
+                "Aspirin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 50,
+            "ldl": 160,
+            "hba1c": 7.5,
+            "glucose": 140,
+            "insulin": 25.0,
+            "c_peptide": 2.8
+        },
+        "clinical_note": "Patient presents with hypertension and diabetes. Patient is a 58-year-old male with a BMI of 29.5. He has a history of smoking but has quit. He is currently taking Metformin, Lisinopril, and Aspirin. His blood pressure is elevated and his cholesterol levels are high. He is advised to make lifestyle changes and increase his physical activity.",
+        "targets": {
+            "diagnosis": "Diabetes Mellitus Type 2, Hypertension",
+            "treatment_plan": "Lifestyle modifications, Medications",
+            "drug_recommendations": [
+                "Metformin",
+                "Lisinopril",
+                "Aspirin"
+            ],
+            "summary": "Patient diagnosed with diabetes and hypertension. Recommended treatment plan includes lifestyle modifications and medications."
+        }
+    },
+    {
+        "id": "04391ec6-5b44-4dd7-91ed-a76986691863",
+        "demographics": {
+            "age": 55,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "No",
+            "family_history": "Father had hypertension",
+            "allergies": [
+                "Penicillin",
+                "Aspirin"
+            ],
+            "current_medications": [
+                "lisinopril",
+                "amlodipine"
+            ]
+        },
+        "lab_results": {
+            "bmi": 30.2,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 160,
+            "hdl": 45,
+            "ldl": 140,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "The patient is a 55 y.o. male with hypertension and a history of smoking. His blood pressure is elevated and his cholesterol is slightly high. He is on lisinopril and amlodipine.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Continue current medications and make lifestyle changes to improve blood pressure and cholesterol.",
+            "drug_recommendations": [
+                "Increase lisinopril dosage",
+                "Add a statin for cholesterol management"
+            ],
+            "summary": "The patient is at high risk for cardiovascular disease and needs to make significant lifestyle changes to improve his health."
+        }
+    },
+    {
+        "id": "b13f45b4-0642-40fa-9929-7ef11015c123",
+        "demographics": {
+            "age": 52,
+            "gender": "Male",
+            "ethnicity": "Hispanic"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "No history of recreational drug use",
+            "family_history": "Father passed away from heart disease",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Metformin",
+                "lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 40,
+            "ldl": 140,
+            "hba1c": 7.5,
+            "glucose": 180,
+            "insulin": 8.0,
+            "c_peptide": 1.8
+        },
+        "clinical_note": "Patient presents with a history of hypertension and diabetes. Blood work shows elevated LDL and HBA1C, but otherwise normal lab results. Will continue Metformin and Lisinopril. Scheduled follow-up in 6 months to reassess blood work.",
+        "targets": {
+            "diagnosis": "Diabetes, Hypertension",
+            "treatment_plan": "Continue current medications, schedule follow-up in 6 months to reassess blood work",
+            "drug_recommendations": [
+                "Metformin",
+                "Lisinopril"
+            ],
+            "summary": "Continue current medications and schedule follow-up in 6 months to reassess blood work."
+        }
+    },
+    {
+        "id": "44449fae-827a-42e8-80c1-5206a3d87b17",
+        "demographics": {
+            "age": 55,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social",
+            "drug_use": "Recreational (past)",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Penicillin",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Metoprolol",
+                "Aspirin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 32.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 60,
+            "ldl": 150,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient is a 55-year-old male with a history of hypertension and dyslipidemia. His blood pressure is well-controlled on Metoprolol. He reports a history of smoking but quit 10 years ago. His family history is noted. No current acute complaints. Will continue lipid-lowering therapy and monitor for any changes.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Medication management and lifestyle modification",
+            "drug_recommendations": [
+                "Statins"
+            ],
+            "summary": "This patient requires ongoing management of their hypertension and dyslipidemia."
+        }
+    },
+    {
+        "id": "e711163d-af0b-4aa9-bda1-2d492d1a5f5d",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "None",
+            "family_history": "Father had hypertension",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Amlodipine",
+                "Atorvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "130/80",
+            "cholesterol_total": 220,
+            "triglycerides": 160,
+            "hdl": 45,
+            "ldl": 180,
+            "hba1c": 6.5,
+            "glucose": 110,
+            "insulin": 12.5,
+            "c_peptide": 1.8
+        },
+        "clinical_note": "Patient presents with hypertension and high cholesterol. He is a 42-year-old male with a BMI of 29.5. He has a history of smoking but quit 5 years ago. He has been taking Amlodipine and Atorvastatin for the past 2 years. His blood pressure is currently 130/80 and his cholesterol levels are elevated. He has been advised to follow a strict diet and exercise regimen.",
+        "targets": {
+            "diagnosis": "Hypertension and Hyperlipidemia",
+            "treatment_plan": "Lifestyle modifications and medication",
+            "drug_recommendations": [
+                "Amlodipine",
+                "Atorvastatin",
+                "Simvastatin"
+            ],
+            "summary": "Patient requires ongoing management of hypertension and hyperlipidemia"
+        }
+    },
+    {
+        "id": "4d83bf24-c856-4a9d-abf9-48111384ce20",
+        "demographics": {
+            "age": 42,
+            "gender": "Female",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "None",
+            "family_history": "Father had hypertension",
+            "allergies": [
+                "Peanut allergy"
+            ],
+            "current_medications": [
+                "Losartan 50mg daily"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 60,
+            "ldl": 150,
+            "hba1c": null,
+            "glucose": 120,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient is a 42-year-old female with hypertension. She has a history of smoking and has undergone smoking cessation therapy. Her BMI is 28.5, with a blood pressure of 140/90. She is currently taking Losartan 50mg daily. Further evaluation is needed to assess her risk for cardiovascular disease.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Manage blood pressure through lifestyle modifications and medication. Schedule follow-up appointment in 6 weeks.",
+            "drug_recommendations": [
+                "Increase dose of Losartan to 100mg daily",
+                "Start Atenolol 50mg daily"
+            ],
+            "summary": "Patient requires ongoing management of hypertension to prevent cardiovascular complications."
+        }
+    },
+    {
+        "id": "0c3be16b-eda4-44fb-80e8-732b93e8781e",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Current",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "Former",
+            "family_history": "Father had heart disease at 55",
+            "allergies": [
+                "Penicillin",
+                "Latex"
+            ],
+            "current_medications": [
+                "Metformin 500mg",
+                "Lisinopril 10mg"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 50,
+            "ldl": 160,
+            "hba1c": 7.5,
+            "glucose": 140,
+            "insulin": 10.0,
+            "c_peptide": 2.5
+        },
+        "clinical_note": "This patient has long-standing hypertension with a recent diagnosis of diabetes. They are smokers and consume moderate amounts of alcohol. They have a family history of heart disease. Lab values show elevated cholesterol and triglycerides. We will continue to monitor their glucose and HbA1c levels. Treatment plan will include lifestyle modifications and medication adjustment.",
+        "targets": {
+            "diagnosis": "Diabetes and Hypertension",
+            "treatment_plan": "Lifestyle modifications, medication adjustment, close glucose monitoring",
+            "drug_recommendations": [
+                "Metformin",
+                "Lisinopril"
+            ],
+            "summary": "Diabetes and hypertension management, lifestyle modifications, close glucose monitoring"
+        }
+    },
+    {
+        "id": "b347f8f7-1788-423d-b293-c4bf2e0b9ca0",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Lisinopril",
+                "Metformin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 30.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 200,
+            "triglycerides": 150,
+            "hdl": 60,
+            "ldl": 120,
+            "hba1c": 8.2,
+            "glucose": 180,
+            "insulin": 6.0,
+            "c_peptide": 2.5
+        },
+        "clinical_note": "Patient is a 42-year-old male with a history of hypertension and diabetes. He has a BMI of 30.5 and blood pressure of 140/90. He is on Lisinopril and Metformin. He reports a history of smoking but quit 10 years ago. His glucose levels are elevated at 180 mg/dL.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes",
+            "treatment_plan": "Continue current medications and lifestyle modifications. Monitor glucose levels closely.",
+            "drug_recommendations": [
+                "Amlodipine",
+                "SGLT2 inhibitors"
+            ],
+            "summary": "Patient has hypertension and diabetes and requires close monitoring of glucose levels."
+        }
+    },
+    {
+        "id": "7a409b02-de65-404f-9e39-152ea6ac5760",
+        "demographics": {
+            "age": 42,
+            "gender": "Female",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social",
+            "drug_use": "None",
+            "family_history": "Father had heart disease, Mother had diabetes",
+            "allergies": [
+                "Peanut"
+            ],
+            "current_medications": [
+                "Lisinopril (20mg), Simvastatin (40mg)"
+            ]
+        },
+        "lab_results": {
+            "bmi": 27.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": null,
+            "triglycerides": null,
+            "hdl": 60,
+            "ldl": 100,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient presents with elevated blood pressure, current smoker, and recent family history of heart disease. Medications include Lisinopril and Simvastatin. Recommend continued monitoring and adjustment of medications as necessary.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Medication adjustment, lifestyle modifications",
+            "drug_recommendations": [
+                "Losartan (50mg), Metformin (500mg)"
+            ],
+            "summary": "Patient requires medication adjustment and lifestyle modifications to manage hypertension."
+        }
+    },
+    {
+        "id": "b241c998-68b4-4d5d-878b-bc0226b2c3dd",
+        "demographics": {
+            "age": 58,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [],
+            "current_medications": [
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 26.4,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 200,
+            "triglycerides": 150,
+            "hdl": 45,
+            "ldl": 130,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient presents with hypertension and hyperlipidemia. Blood pressure is elevated at 140/90 and total cholesterol is 200. Former smoker with some family history of heart disease. Will consider a statin and beta-blocker to manage these conditions.",
+        "targets": {
+            "diagnosis": "Hypertension and Hyperlipidemia",
+            "treatment_plan": "Medication management and lifestyle modifications",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Metoprolol"
+            ],
+            "summary": "Patient requires ongoing management of hypertension and hyperlipidemia."
+        }
+    },
+    {
+        "id": "8bc2a42b-521f-4bd0-8f9b-93e5817edc06",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "No history",
+            "family_history": "Hypertension in mother, Diabetes in father",
+            "allergies": [
+                "Penicillin",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Lisinopril",
+                "Aspirin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.3,
+            "blood_pressure": "140/90",
+            "cholesterol_total": null,
+            "triglycerides": null,
+            "hdl": null,
+            "ldl": 120,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "The patient is a 42-year-old male with a history of hypertension and previous smoking. His blood pressure is elevated at 140/90. He is currently taking Lisinopril and Aspirin. A detailed physical examination reveals no significant abnormalities. The patient's BMI is 28.3, indicating overweight. His lipid profile is normal with LDL of 120.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Monitor blood pressure, lifestyle modifications and medications as needed",
+            "drug_recommendations": [
+                "Lisinopril",
+                "Aspirin"
+            ],
+            "summary": "The patient requires close monitoring of blood pressure and adherence to medication regimen to manage hypertension."
+        }
+    },
+    {
+        "id": "eba9527b-a936-461a-8811-331d39a88a72",
+        "demographics": {
+            "age": 56,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Socially",
+            "drug_use": "None",
+            "family_history": "Hypertension on mother's side",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Atorvastatin",
+                "Metoprolol"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.8,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 230,
+            "triglycerides": 180,
+            "hdl": 60,
+            "ldl": 150,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "The patient presents with a 2-year history of hypertension and hyperlipidemia. He is a former smoker, consumes alcohol socially, and has a family history of hypertension on his mother's side. His current medications include atorvastatin and metoprolol. Blood pressure is 140/90 mmHg, and labs show a total cholesterol of 230 mg/dL, triglycerides of 180 mg/dL, and an LDL of 150 mg/dL. Recommendations include further lifestyle modifications and potential adjustments to his current medication regimen.",
+        "targets": {
+            "diagnosis": "Hyperlipidemia",
+            "treatment_plan": "Lifestyle modifications and potential medication adjustments",
+            "drug_recommendations": [
+                "Statins",
+                "Cholesterol-lowering medications"
+            ],
+            "summary": "Patient presents with hyperlipidemia and hypertension, with recommendations for lifestyle modifications and potential medication adjustments."
+        }
+    },
+    {
+        "id": "8b5146a8-b3e1-439f-9340-b7a88b767cea",
+        "demographics": {
+            "age": 62,
+            "gender": "Female",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "No history",
+            "family_history": "Mother had heart disease",
+            "allergies": [
+                "Peanut allergy"
+            ],
+            "current_medications": [
+                "Lisinopril 10mg daily"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 40,
+            "ldl": 140,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient is a 62-year-old female with a history of hypertension and smoking. She has a BMI of 28.5 and her blood pressure is elevated at 140/90. Her cholesterol is elevated with a total of 220 and LDL of 140. I recommend starting her on Atorvastatin 20mg daily to help lower her cholesterol. I will also refer her to cardiology for further evaluation.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Lifestyle modifications and medication management",
+            "drug_recommendations": [
+                "Atorvastatin 20mg daily",
+                "Lisinopril 10mg daily"
+            ],
+            "summary": "Patient is a 62-year-old female with hypertension. She has elevated cholesterol and blood pressure. She will start on Atorvastatin and Lisinopril, and be referred to cardiology."
+        }
+    },
+    {
+        "id": "38c643d4-562f-445b-b544-5a9ebfef3039",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinking",
+            "drug_use": "None",
+            "family_history": "Father had hypertension, Mother had diabetes",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Amlodipine 10mg",
+                "Aspirin 81mg"
+            ]
+        },
+        "lab_results": {
+            "bmi": 25.5,
+            "blood_pressure": "150/90",
+            "cholesterol_total": 230,
+            "triglycerides": 180,
+            "hdl": 45,
+            "ldl": 160,
+            "hba1c": 5.5,
+            "glucose": 110,
+            "insulin": 5.2,
+            "c_peptide": 1.3
+        },
+        "clinical_note": "Pt is a 45yo male presenting with hypertension and hyperlipidemia. BP is elevated at 150/90. LDL is high at 160. Considering starting Lisinopril 20mg and Atorvastatin 40mg.",
+        "targets": {
+            "diagnosis": "Hypertension and Hyperlipidemia",
+            "treatment_plan": "Lisinopril 20mg and Atorvastatin 40mg",
+            "drug_recommendations": [
+                "Lisinopril 20mg",
+                "Atorvastatin 40mg",
+                "Aspirin 81mg"
+            ],
+            "summary": "Pt requires medical intervention for hypertension and hyperlipidemia."
+        }
+    },
+    {
+        "id": "07edd72c-9377-4612-b23a-4e4d4f99192d",
+        "demographics": {
+            "age": 58,
+            "gender": "Female",
+            "ethnicity": "Hispanic"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Lisinopril",
+                "Metformin",
+                "Aspirin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 32.1,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 50,
+            "ldl": 130,
+            "hba1c": 7.5,
+            "glucose": 180,
+            "insulin": 5.2,
+            "c_peptide": 3.0
+        },
+        "clinical_note": "Patient is a 58-year-old Hispanic female with a history of hypertension and diabetes. She is a former smoker and reports social drinking. Her father had a history of heart disease. She is currently taking Lisinopril, Metformin, and Aspirin. Her blood pressure is elevated and she has high glucose levels. I recommend increasing her physical activity and monitoring her blood sugar levels closely.",
+        "targets": {
+            "diagnosis": "Hypertension, Diabetes",
+            "treatment_plan": "Lifestyle modifications and medication adjustments",
+            "drug_recommendations": [
+                "Increase Lisinopril dose",
+                "Add a statin to lower cholesterol"
+            ],
+            "summary": "Patient requires close monitoring of blood pressure and glucose levels, with potential adjustments to medication and lifestyle changes."
+        }
+    },
+    {
+        "id": "48630e44-d8cf-4745-ba22-1f11c7d473c5",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Peanut allergy"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 250,
+            "hdl": 40,
+            "ldl": 160,
+            "hba1c": 7.2,
+            "glucose": 150,
+            "insulin": 6.0,
+            "c_peptide": 2.5
+        },
+        "clinical_note": "Patient is a 45 year old male with a history of hypertension and type 2 diabetes. He has a BMI of 29.5 and elevated cholesterol levels. His blood pressure is under control with Lisinopril but his HbA1c is slightly elevated at 7.2. We will need to adjust his Metformin dosage and add a statin to lower his cholesterol.",
+        "targets": {
+            "diagnosis": "Type 2 Diabetes, Hypertension",
+            "treatment_plan": "Continue Metformin and Lisinopril, add a statin",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Metformin ER 2000mg"
+            ],
+            "summary": "Patient needs to make lifestyle changes to manage his diabetes and hypertension."
+        }
+    },
+    {
+        "id": "285d672e-c9c7-419c-a408-d42bd7a437c4",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Aspirin",
+                "Atenolol"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.2,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 200,
+            "triglycerides": 150,
+            "hdl": 60,
+            "ldl": 120,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient presented with hypertension and a history of smoking. BP is elevated at 140/90 mmHg. Recommend further testing and possible referral to cardiology.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Lifestyle modification and pharmacological therapy",
+            "drug_recommendations": [
+                "Losartan",
+                "Lisinopril"
+            ],
+            "summary": "Patient's blood pressure is elevated and warrants further evaluation and treatment."
+        }
+    },
+    {
+        "id": "e659d0f7-14e1-471e-895b-647fc14637c8",
+        "demographics": {
+            "age": 55,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Peanuts"
+            ],
+            "current_medications": [
+                "Amlodipine"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 230,
+            "triglycerides": 140,
+            "hdl": 60,
+            "ldl": 180,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient is a 55-year-old male with hypertension and a history of smoking. He has been on Amlodipine for blood pressure control. His blood work shows elevated cholesterol and triglycerides, which will need to be addressed.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Lifestyle modifications and medication adjustment.",
+            "drug_recommendations": [
+                "Statins for cholesterol management"
+            ],
+            "summary": "Patient requires further management of hypertension and elevated cholesterol levels."
+        }
+    },
+    {
+        "id": "70068271-0087-4e43-9e7e-ece97a417ed1",
+        "demographics": {
+            "age": 42,
+            "gender": "Female",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "No history",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Peanut allergy"
+            ],
+            "current_medications": [
+                "Aspirin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 200,
+            "triglycerides": 150,
+            "hdl": 60,
+            "ldl": 120,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "The patient is a 42-year-old female with a history of hypertension and a former smoker. She has a BMI of 28.5 and blood pressure of 140/90 mmHg. Her cholesterol levels are elevated, with a total cholesterol of 200 mg/dL and LDL of 120 mg/dL. She has no known allergies and is currently taking aspirin and lisinopril.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Lifestyle modifications and medication",
+            "drug_recommendations": [
+                "Lisinopril",
+                "Atorvastatin"
+            ],
+            "summary": "The patient requires lifestyle modifications and medication to manage her hypertension."
+        }
+    },
+    {
+        "id": "5b7165ec-23e1-4841-8eab-8b19d84eb442",
+        "demographics": {
+            "age": 62,
+            "gender": "Male",
+            "ethnicity": "White"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "No history of recreational drug use",
+            "family_history": "Father had heart disease, mother had diabetes",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Atorvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 30.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 45,
+            "ldl": 165,
+            "hba1c": 7.2,
+            "glucose": 120,
+            "insulin": 10.0,
+            "c_peptide": 0.8
+        },
+        "clinical_note": "This 62-year-old male patient presents with a history of hypertension and diabetes. He has a BMI of 30.5 and a blood pressure of 140/90. His lipid profile shows a total cholesterol of 220 and an LDL of 165. He is currently taking Metformin and Atorvastatin. He has a history of smoking, but has been a former smoker for 10 years. His family history is significant for heart disease on his father's side and diabetes on his mother's side.",
+        "targets": {
+            "diagnosis": "Type 2 Diabetes Mellitus with Hypertension",
+            "treatment_plan": "Optimize current medication regimen, encourage lifestyle modifications to improve glycemic control and blood pressure",
+            "drug_recommendations": [
+                "Pioglitazone",
+                "Losartan"
+            ],
+            "summary": "This patient requires close monitoring of his diabetes and hypertension. He should be encouraged to make lifestyle changes to improve his blood pressure and glucose control."
+        }
+    },
+    {
+        "id": "9dc1e8c6-9374-43e0-8b95-725c5ea33523",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had heart disease, mother had diabetes",
+            "allergies": [
+                "Penicillin allergy"
+            ],
+            "current_medications": [
+                "Amlodipine 10mg daily",
+                "Metformin 500mg TID"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 200,
+            "triglycerides": 150,
+            "hdl": 40,
+            "ldl": 120,
+            "hba1c": 7.5,
+            "glucose": 180,
+            "insulin": 20.0,
+            "c_peptide": 3.0
+        },
+        "clinical_note": "45 year old male with history of hypertension and diabetes, presenting with new onset of chest pain and shortness of breath. Patient has a history of smoking and currently takes Amlodipine and Metformin.",
+        "targets": {
+            "diagnosis": "Diabetes, Hypertension",
+            "treatment_plan": "Continue Amlodipine and Metformin, Start Statin",
+            "drug_recommendations": [
+                "Atorvastatin 20mg daily",
+                "Aspirin 81mg daily"
+            ],
+            "summary": "Patient has multiple risk factors for cardiovascular disease and requires aggressive treatment and lifestyle modifications."
+        }
+    },
+    {
+        "id": "50958c18-fda4-4923-af84-6e8b1cfd0845",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Amlodipine",
+                "Aspirin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 32.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 60,
+            "ldl": 140,
+            "hba1c": 6.5,
+            "glucose": 120,
+            "insulin": 5.5,
+            "c_peptide": 2.1
+        },
+        "clinical_note": "Patient presents with hypertension. Blood pressure reading of 140/90 mmHg. Lipid panel reveals elevated cholesterol and triglycerides. Patient reports a history of smoking, but has quit for 10 years. Father had heart disease. Prescribe Amlodipine and Aspirin. Schedule follow-up in 6 weeks.",
+        "targets": {
+            "diagnosis": "Hypertension with Dyslipidemia",
+            "treatment_plan": "Lifestyle modifications and medication management",
+            "drug_recommendations": [
+                "Amlodipine",
+                "Atorvastatin",
+                "Aspirin"
+            ],
+            "summary": "Patient requires aggressive management of hypertension and dyslipidemia."
+        }
+    },
+    {
+        "id": "cac6b86b-5498-4d4d-a225-3125aecacf42",
+        "demographics": {
+            "age": 52,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": true,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "None",
+            "family_history": "Father had heart disease, mother had hypertension",
+            "allergies": [
+                "Peanut allergy"
+            ],
+            "current_medications": [
+                "Lisinopril",
+                "Atorvastatin",
+                "Metformin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": null,
+            "triglycerides": null,
+            "hdl": 60,
+            "ldl": 150,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient presents with hypertension, heart disease, and hyperlipidemia. Medications are lisinopril, atorvastatin, and metformin. Patient is a 52-year-old male Caucasian with a BMI of 28.5. He has a history of smoking but has quit. He is moderately active and consumes alcohol occasionally.",
+        "targets": {
+            "diagnosis": "Hypertension, Heart Disease, Hyperlipidemia",
+            "treatment_plan": "Continue current medications, follow up in 6 weeks",
+            "drug_recommendations": [
+                "Lisinopril",
+                "Atorvastatin",
+                "Metformin"
+            ],
+            "summary": "Patient with hypertension, heart disease, and hyperlipidemia on current medications. Needs follow-up in 6 weeks."
+        }
+    },
+    {
+        "id": "52775687-c801-4401-b804-ffb2e15cd35b",
+        "demographics": {
+            "age": 42,
+            "gender": "Female",
+            "ethnicity": "Hispanic"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Current",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "None",
+            "family_history": "Father had diabetes",
+            "allergies": [
+                "Penicillin",
+                "Ibuprofen"
+            ],
+            "current_medications": [
+                "Metoprolol",
+                "Simvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 25.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 40,
+            "ldl": 140,
+            "hba1c": null,
+            "glucose": 90,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient is a 42-year-old female with hypertension and hyperlipidemia. She is a current smoker and has a family history of diabetes. She is on Metoprolol and Simvastatin.",
+        "targets": {
+            "diagnosis": "Hypertension and Hyperlipidemia",
+            "treatment_plan": "Aggressive blood pressure and lipid management",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Losartan"
+            ],
+            "summary": "Patient requires aggressive management of her cardiovascular risk factors."
+        }
+    },
+    {
+        "id": "10ddc3ec-337e-4900-ba78-d85aed2959ca",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 40,
+            "ldl": 160,
+            "hba1c": 7.5,
+            "glucose": 180,
+            "insulin": 10.0,
+            "c_peptide": 2.5
+        },
+        "clinical_note": "Patient is a 45-year-old Caucasian male with a history of hypertension and type 2 diabetes. He has been smoking occasionally but has not smoked in years. His labs show elevated cholesterol and triglycerides, and his HbA1c is slightly elevated at 7.5%. He is on Metformin for his diabetes and Lisinopril for his hypertension. The patient's blood pressure is elevated at 140/90. The plan is to continue his current medications and work on lifestyle changes to lower his cholesterol and blood pressure.",
+        "targets": {
+            "diagnosis": "Hypertension, Type 2 Diabetes",
+            "treatment_plan": "Continue current medications, work on lifestyle changes",
+            "drug_recommendations": [
+                "Statins to lower cholesterol",
+                "ACE inhibitors to lower blood pressure"
+            ],
+            "summary": "Patient needs to work on lifestyle changes to improve his hypertension and diabetes management"
+        }
+    },
+    {
+        "id": "dd1b75e6-ee6b-4090-a985-d8da6577a910",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had hypertension at age 50",
+            "allergies": [
+                "Peanuts"
+            ],
+            "current_medications": [
+                "Metformin 500mg",
+                "Amlodipine 10mg"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.25,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 45,
+            "ldl": 130,
+            "hba1c": 7.5,
+            "glucose": 180,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient is a 45-year-old male with a history of hypertension and diabetes. He is a former smoker but has not used any recreational drugs. His family history is positive for hypertension in his father. He is currently on Metformin 500mg and Amlodipine 10mg. His lab results show high cholesterol, triglycerides, and LDL levels. He will require further management of his lipid profiles and possibly a statin.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes",
+            "treatment_plan": "Dietary changes, exercise, and medication adjustment.",
+            "drug_recommendations": [
+                "Atorvastatin 20mg",
+                "Metformin 1000mg"
+            ],
+            "summary": "Patient needs to follow up for further management of hypertension and diabetes."
+        }
+    },
+    {
+        "id": "7497fc6a-e0a3-4366-bbfb-958b30d87d6a",
+        "demographics": {
+            "age": 62,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "None",
+            "family_history": "Mother has hypertension",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Lisinopril",
+                "Atorvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 27.3,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 50,
+            "ldl": 150,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient presents with hypertension and hyperlipidemia. Blood pressure 140/90, cholesterol 220, triglycerides 180. Recommending statin therapy and lifestyle modifications.",
+        "targets": {
+            "diagnosis": "Hypertension and Hyperlipidemia",
+            "treatment_plan": "Lifestyle modifications and statin therapy",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Lisinopril"
+            ],
+            "summary": "Patient with hypertension and hyperlipidemia requires lifestyle modifications and statin therapy."
+        }
+    },
+    {
+        "id": "fab510b2-3138-45bd-a660-76e60cc7c4d3",
+        "demographics": {
+            "age": 67,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "None",
+            "family_history": "Father with heart disease",
+            "allergies": [
+                "Penicillin",
+                "Sulfonamide"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 34.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 240,
+            "triglycerides": 180,
+            "hdl": 80,
+            "ldl": 160,
+            "hba1c": 8.5,
+            "glucose": 200,
+            "insulin": 20.0,
+            "c_peptide": 4.0
+        },
+        "clinical_note": "The patient is a 67-year-old male with a history of hypertension, diabetes, and former smoking. He has a family history of heart disease and is currently taking Metformin and Lisinopril for his diabetes and hypertension. His lab results show elevated cholesterol, triglycerides, and HbA1c. I recommend continuing his current medication regimen and referring him to a cardiologist for further evaluation.",
+        "targets": {
+            "diagnosis": "Diabetes, Hypertension, Dyslipidemia",
+            "treatment_plan": "Continuation of current medication regimen, referral to cardiologist",
+            "drug_recommendations": [
+                "Metformin",
+                "Lisinopril",
+                "Atorvastatin"
+            ],
+            "summary": "Patient requires continued management of diabetes, hypertension, and dyslipidemia"
+        }
+    },
+    {
+        "id": "c8c6a4ab-93c8-4b6d-9226-8cc28220668c",
+        "demographics": {
+            "age": 57,
+            "gender": "Female",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Penicillin",
+                "Latex"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 25.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 150,
+            "hdl": 60,
+            "ldl": 160,
+            "hba1c": 7.2,
+            "glucose": 120,
+            "insulin": 5.0,
+            "c_peptide": 2.0
+        },
+        "clinical_note": "Patient presents with hypertension and diabetes. Blood pressure is slightly elevated. Glucose and HbA1c levels are within target range. Current medications include Metformin and Lisinopril. Patient is a former smoker and has a family history of heart disease.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes",
+            "treatment_plan": "Continue current medications and lifestyle recommendations. Consider adding a statin to lower LDL levels.",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Amlodipine"
+            ],
+            "summary": "This patient requires ongoing management of hypertension and diabetes. Further workup and treatment may be necessary as indicated by lab results and clinical history."
+        }
+    },
+    {
+        "id": "4bd1d0ce-5799-4369-8014-613f865fca6a",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Current",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "Former user of marijuana",
+            "family_history": "Father had heart disease, mother had diabetes",
+            "allergies": [
+                "Penicillin allergy"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Amlodipine",
+                "Simvastatin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 40,
+            "ldl": 150,
+            "hba1c": 7.2,
+            "glucose": 160,
+            "insulin": 8.5,
+            "c_peptide": 2.2
+        },
+        "clinical_note": "The patient is a 42-year-old male with a history of hypertension, diabetes, and current smoking status. He is on Metformin for diabetes and Amlodipine for blood pressure. His current medications include Simvastatin and he has a penicillin allergy. He reports being a social drinker and has a history of marijuana use. His father had heart disease and his mother had diabetes.",
+        "targets": {
+            "diagnosis": "Hypertension, Diabetes",
+            "treatment_plan": "Continue medications, lifestyle modifications",
+            "drug_recommendations": [
+                "Losartan",
+                "Sitagliptin",
+                "Aspirin"
+            ],
+            "summary": "The patient requires continued management of his hypertension and diabetes with lifestyle modifications and medication adjustments."
+        }
+    },
+    {
+        "id": "94b49154-934c-4afa-be39-4b43f63cfcb9",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Moderate",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Shellfish",
+                "Peanuts"
+            ],
+            "current_medications": [
+                "Amlodipine",
+                "Aspirin"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": null,
+            "triglycerides": null,
+            "hdl": 50,
+            "ldl": 120,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "This 42-year-old male patient presents with hypertension and a history of smoking. His blood pressure is elevated at 140/90 mmHg, and his LDL level is slightly elevated. He is currently taking Amlodipine and Aspirin. I will prescribe Metoprolol and advise lifestyle modifications.",
+        "targets": {
+            "diagnosis": "Hypertension and Hyperlipidemia",
+            "treatment_plan": "Medication management and lifestyle modifications",
+            "drug_recommendations": [
+                "Metoprolol",
+                "Atorvastatin"
+            ],
+            "summary": "Patient with hypertension and hyperlipidemia requiring medication management and lifestyle modifications."
+        }
+    },
+    {
+        "id": "e30eac52-6adb-439e-91ed-db7d290d050d",
+        "demographics": {
+            "age": 42,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinker",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Amlodipine"
+            ]
+        },
+        "lab_results": {
+            "bmi": 25.9,
+            "blood_pressure": "130/85",
+            "cholesterol_total": 190,
+            "triglycerides": 120,
+            "hdl": 60,
+            "ldl": 130,
+            "hba1c": 7.5,
+            "glucose": 140,
+            "insulin": 5.0,
+            "c_peptide": 0.8
+        },
+        "clinical_note": "Patient is a 42-year-old male with a history of hypertension and diabetes. He is currently on Metformin and Amlodipine. His blood pressure is 130/85, and his HbA1c is 7.5. He has a family history of heart disease but does not have any other significant medical conditions. We will continue to monitor his blood pressure and HbA1c levels.",
+        "targets": {
+            "diagnosis": "Hypertension and Diabetes",
+            "treatment_plan": "Continue Metformin and Amlodipine, monitor blood pressure and HbA1c levels",
+            "drug_recommendations": [
+                "Metformin",
+                "Amlodipine"
+            ],
+            "summary": "Patient is a 42-year-old male with a history of hypertension and diabetes. He is currently on Metformin and Amlodipine."
+        }
+    },
+    {
+        "id": "06ac1cb5-4099-4c97-9c91-64dcf6a724a6",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "Hispanic"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Socially",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Peanut allergy"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 28.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 40,
+            "ldl": 150,
+            "hba1c": 7.2,
+            "glucose": 180,
+            "insulin": 6.5,
+            "c_peptide": 2.8
+        },
+        "clinical_note": "Patient presents with hypertension and type 2 diabetes. Blood pressure is elevated at 140/90, and glucose is high at 180 mg/dL. HbA1c is 7.2, indicating poor control. Medications include metformin and lisinopril. Lifestyle modifications are recommended, including weight loss and increased exercise.",
+        "targets": {
+            "diagnosis": "Hypertension, Type 2 Diabetes",
+            "treatment_plan": "Medication adherence, lifestyle modifications",
+            "drug_recommendations": [
+                "Increase lisinopril to 20mg daily",
+                "Consider adding a sulfonylurea for diabetes control"
+            ],
+            "summary": "Patient has hypertension and type 2 diabetes, requiring medication adherence and lifestyle modifications for optimal management."
+        }
+    },
+    {
+        "id": "223a972e-00c3-4cd6-a008-161609bfc6fb",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "White"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social",
+            "drug_use": "None",
+            "family_history": "Hypertension - father",
+            "allergies": [
+                "Peanut allergy"
+            ],
+            "current_medications": [
+                "Amlodipine, Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 27.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 240,
+            "triglycerides": 280,
+            "hdl": 40,
+            "ldl": 140,
+            "hba1c": 6.2,
+            "glucose": 126,
+            "insulin": 5.5,
+            "c_peptide": 2.4
+        },
+        "clinical_note": "Patient presents with a history of hypertension and a BMI of 27.5. Current medications include Amlodipine and Lisinopril. Lab results indicate elevated LDL and triglyceride levels. Recommend continuation of current medications and a low-fat diet.",
+        "targets": {
+            "diagnosis": "Hypertension",
+            "treatment_plan": "Continue current medications, low-fat diet",
+            "drug_recommendations": [
+                "Amlodipine",
+                "Lisinopril"
+            ],
+            "summary": "Patient requires ongoing management of hypertension with a focus on lifestyle modifications and medication adherence."
+        }
+    },
+    {
+        "id": "c9d02317-a5b3-4410-8ba2-faa1107fd371",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Occasional",
+            "drug_use": "None",
+            "family_history": "Father had hypertension",
+            "allergies": [
+                "Peanuts",
+                "Shellfish"
+            ],
+            "current_medications": [
+                "Atenolol 50mg",
+                "Lisinopril 20mg"
+            ]
+        },
+        "lab_results": {
+            "bmi": 27.2,
+            "blood_pressure": "130/80",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 55,
+            "ldl": 140,
+            "hba1c": 6.5,
+            "glucose": 110,
+            "insulin": 8.2,
+            "c_peptide": 4.5
+        },
+        "clinical_note": "Patient has long-standing hypertension. He has a history of smoking but quit 5 years ago. His BMI is slightly elevated, and his lipid profile suggests high cholesterol. He will need to be started on a statin and a beta blocker as part of his treatment plan. We will also need to monitor his glucose and insulin levels.",
+        "targets": {
+            "diagnosis": "Hypertension with hyperlipidemia",
+            "treatment_plan": "Lifestyle modifications and pharmacotherapy to lower blood pressure and cholesterol levels",
+            "drug_recommendations": [
+                "Atorvastatin 40mg",
+                "Metoprolol 25mg"
+            ],
+            "summary": "Patient requires medical attention for hypertension and high cholesterol. Lifestyle modifications and medication will be necessary to manage these conditions."
+        }
+    },
+    {
+        "id": "3af6bf47-714f-44d0-aad2-9843ace00a75",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": false,
+            "smoking_status": "Current",
+            "alcohol_consumption": "Social",
+            "drug_use": "None",
+            "family_history": "Father had heart disease",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Aspirin",
+                "Metoprolol"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.7,
+            "blood_pressure": "155/95",
+            "cholesterol_total": 230,
+            "triglycerides": 200,
+            "hdl": 40,
+            "ldl": 170,
+            "hba1c": null,
+            "glucose": null,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "Patient presents with hypertension and elevated cholesterol levels. Blood pressure was elevated at 155/95 mmHg. Cholesterol levels were 230 mg/dL, with LDL at 170 and HDL at 40. He is a current smoker and has a family history of heart disease. The patient's current medications include Aspirin and Metoprolol. He has no known allergies and does not use recreational substances.",
+        "targets": {
+            "diagnosis": "Hypertension with hyperlipidemia",
+            "treatment_plan": "Initiate statin therapy and lifestyle modification",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Losartan"
+            ],
+            "summary": "Patient requires treatment for hypertension and elevated cholesterol levels"
+        }
+    },
+    {
+        "id": "b451e3a2-8616-4720-a21e-39ebd9f2410d",
+        "demographics": {
+            "age": 62,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social drinking",
+            "drug_use": "No",
+            "family_history": "Father had hypertension and high cholesterol",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Atorvastatin",
+                "Metformin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 29.3,
+            "blood_pressure": "140/90",
+            "cholesterol_total": null,
+            "triglycerides": 250,
+            "hdl": 60,
+            "ldl": 120,
+            "hba1c": 8.5,
+            "glucose": 250,
+            "insulin": 25.0,
+            "c_peptide": 5.6
+        },
+        "clinical_note": "Patient is a 62-year-old male presented with blood pressure of 140/90 mmHg, BMI of 29.3 kg/m^2. He has a history of hypertension, diabetes, and is a former smoker. His lipid profile shows elevated LDL and triglycerides. He is currently on Atorvastatin, Metformin, and Lisinopril. His HbA1c is 8.5% and glucose is 250 mg/dL. He also has an allergy to Penicillin.",
+        "targets": {
+            "diagnosis": "Hypertension, Diabetes, Hyperlipidemia",
+            "treatment_plan": "Continue current medications, lifestyle modifications, and monitor for diabetes and hypertension.",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Metformin",
+                "Lisinopril"
+            ],
+            "summary": "Patient is at increased risk of cardiovascular disease due to hypertension, diabetes, and hyperlipidemia. Close monitoring and lifestyle modifications are necessary."
+        }
+    },
+    {
+        "id": "cc8a5e33-c377-4c18-a58c-0f994aa065c4",
+        "demographics": {
+            "age": 65,
+            "gender": "Male",
+            "ethnicity": "Caucasian"
+        },
+        "clinical_history": {
+            "hypertension": true,
+            "heart_disease": false,
+            "diabetes": true,
+            "smoking_status": "Former",
+            "alcohol_consumption": "Social Drinking",
+            "drug_use": "None",
+            "family_history": "Father had hypertension",
+            "allergies": [
+                "Penicillin"
+            ],
+            "current_medications": [
+                "Metformin",
+                "Lisinopril"
+            ]
+        },
+        "lab_results": {
+            "bmi": 32.5,
+            "blood_pressure": "140/90",
+            "cholesterol_total": 220,
+            "triglycerides": 180,
+            "hdl": 40,
+            "ldl": 150,
+            "hba1c": 7.2,
+            "glucose": 120,
+            "insulin": null,
+            "c_peptide": null
+        },
+        "clinical_note": "The patient is a 65-year-old male with a history of hypertension, currently taking Lisinopril. He also has type 2 diabetes, for which he is taking Metformin. His blood pressure is elevated at 140/90 mmHg, and his LDL cholesterol is high at 150 mg/dL. He has a family history of hypertension. His HbA1c is 7.2%, indicating good diabetes control.",
+        "targets": {
+            "diagnosis": "Diabetes and Hypertension",
+            "treatment_plan": "Continue Metformin and Lisinopril, and refer to a cardiologist for further evaluation.",
+            "drug_recommendations": [
+                "Atorvastatin",
+                "Aspirin"
+            ],
+            "summary": "High blood pressure and high cholesterol are major risk factors for cardiovascular disease. The patient's diabetes and family history of hypertension also increase his risk. Close monitoring and adjustments to his medication regimen are necessary to prevent complications."
+        }
+    }
+]

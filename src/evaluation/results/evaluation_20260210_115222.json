@@ -1,0 +1,66 @@
+{
+  "timestamp": "2026-02-10T11:52:22.847813",
+  "total_queries": 5,
+  "aggregate_metrics": {
+    "answer_success_rate": 1.0,
+    "verification_pass_rate": 0.2,
+    "avg_confidence": 0.9200000000000002,
+    "avg_documents_retrieved": 5.0,
+    "avg_facts_extracted": 5.8,
+    "avg_answer_length": 1580.2,
+    "avg_supported_facts": 0.0,
+    "avg_unsupported_facts": 0.0,
+    "hallucination_detection_rate": 0.0,
+    "queries_with_safety_issues": 0.0,
+    "high_confidence_rate": 1.0,
+    "medium_confidence_rate": 0.0,
+    "low_confidence_rate": 0.0
+  },
+  "individual_results": [
+    {
+      "query": "What treatment is recommended for elderly patients with diabetes?",
+      "answer_generated": true,
+      "confidence": 0.95,
+      "verified": true,
+      "hallucination": false,
+      "docs_retrieved": 5,
+      "facts_extracted": 6
+    },
+    {
+      "query": "How should hypertension be managed in diabetic patients?",
+      "answer_generated": true,
+      "confidence": 0.9,
+      "verified": false,
+      "hallucination": false,
+      "docs_retrieved": 5,
+      "facts_extracted": 6
+    },
+    {
+      "query": "What is the best medication regimen for a 65-year-old with Type 2 diabetes and h",
+      "answer_generated": true,
+      "confidence": 0.9,
+      "verified": false,
+      "hallucination": false,
+      "docs_retrieved": 5,
+      "facts_extracted": 6
+    },
+    {
+      "query": "What are the side effects of metformin?",
+      "answer_generated": true,
+      "confidence": 0.95,
+      "verified": false,
+      "hallucination": false,
+      "docs_retrieved": 5,
+      "facts_extracted": 6
+    },
+    {
+      "query": "Are there any interactions between metformin and aspirin?",
+      "answer_generated": true,
+      "confidence": 0.9,
+      "verified": false,
+      "hallucination": false,
+      "docs_retrieved": 5,
+      "facts_extracted": 5
+    }
+  ]
+}
