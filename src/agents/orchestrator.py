@@ -24,6 +24,7 @@ from agents.researcher import ResearcherAgent
 from agents.verifier import VerifierAgent
 from agents.temporal import TemporalAgent
 from evaluation.metrics import PDSQIMetric
+from sentinel.clinical_guard import ClinicalGuard
 
 load_dotenv()
 
@@ -249,13 +250,21 @@ class SentinelGraph:
         print(f"   Retrieved: {research_result['num_documents']} documents")
         print(f"   Extracted: {research_result['num_facts']} facts")
         
+        # Filter out empty/junk EXTERNAL documents that have no real content
+        valid_documents = [
+            doc for doc in research_result['documents']
+            if doc.get('clinical_note', 'N/A') != 'N/A' or (
+                doc.get('claim', '') and doc.get('claim', '') != 'N/A'
+            )
+        ]
+        
         # Return updates only
         # Note: 'documents', 'facts', 'sources', 'messages' are annotated with operator.add
         return {
-            "documents": research_result['documents'],
+            "documents": valid_documents,
             "facts": research_result['facts'],
-            "sources": [], # Assuming research_result['evidence'] is used else, but let's keep it consistent
-            "messages": [f"Retrieved {research_result['num_documents']} documents"],
+            "sources": valid_documents,
+            "messages": [f"Retrieved {len(valid_documents)} documents (filtered from {research_result['num_documents']})"],
             # Metadata merge needs care if parallel, but usually one writer keeps it simple.
             # We'll skip metadata update for now to avoid conflict or need reducer
         }
@@ -323,7 +332,7 @@ class SentinelGraph:
         }
     
     def generate_answer_node(self, state: AgentState) -> dict:
-        """Node 5: Generate final answer with Quality Evaluation."""
+        """Node 5: Generate final answer with Quality Evaluation + Clinical Guard."""
         
         print("\n[5] GENERATE ANSWER NODE")
         print("-"*70)
@@ -335,28 +344,56 @@ class SentinelGraph:
         # Generate answer
         answer = self._generate_answer(query, verified_facts, sources)
         
+        # ---- LEVEL 2: CLINICAL GUARD ----
+        print("   [CLINICAL GUARD] Running Level 2 Safety Audit...")
+        clinical_guard = ClinicalGuard()
+        guard_result = clinical_guard.audit_answer(answer, query, verified_facts)
+        
+        # If clinical guard found alerts, use the amended answer
+        if guard_result["alerts"]:
+            answer = guard_result["amended_answer"]
+            high_count = sum(1 for a in guard_result["alerts"] if a["severity"] == "HIGH")
+            print(f"   [CLINICAL GUARD] {len(guard_result['alerts'])} alerts ({high_count} critical)")
+        else:
+            print("   [CLINICAL GUARD] No clinical safety issues")
+        
         # QUALITY AUDIT (LLM-as-a-Judge)
         print("   [AUDIT] Assessing PDSQI-9 Quality Score...")
         pdsqi = PDSQIMetric()
         context_str = "\n".join([f"- {f}" for f in verified_facts])
         audit_result = pdsqi.evaluate(query, answer, context_str)
         
-        # Fixed: overall_score is at root level, not inside 'scores'
         score = audit_result.get("overall_score", 0.0)
         print(f"   [SCORE] PDSQI-9 Quality Score: {score}/5.0")
         
         # Append Quality Badge to Answer
-        final_answer = f"{answer}\n\n---\n**Verified Score: {score}/5** (PDSQI-9 Quality Audit)"
+        final_answer = f"{answer}\n\n---\n**Quality Score: {score}/5** (PDSQI-9 Clinical Audit)"
         if score < 3.0:
-            final_answer += "\n⚠️ *Warning: Low quality score. Please verify with primary sources.*"
+            final_answer += "\n\n*Warning: Low quality score. Please verify with primary sources.*"
             
         print(f"   Generated: {len(final_answer)} characters")
+        
+        # Merge clinical guard alerts into safety_issues
+        clinical_safety_issues = [
+            f"[{a['type']}] {a['message']}" for a in guard_result.get("alerts", [])
+            if a["severity"] == "HIGH"
+        ]
         
         # Return updates only
         return {
             "final_answer": final_answer,
-            "metadata": {"quality_score": score, "audit_feedback": audit_result},
-            "messages": [f"Answer generated (Score: {score}/5)"]
+            "safety_issues": clinical_safety_issues,
+            "hallucination_detected": not guard_result.get("safe", True),
+            "metadata": {
+                "quality_score": score,
+                "audit_feedback": audit_result,
+                "clinical_guard": {
+                    "alerts": len(guard_result.get("alerts", [])),
+                    "safe": guard_result.get("safe", True),
+                    "drugs_detected": guard_result.get("drugs_detected", []),
+                }
+            },
+            "messages": [f"Answer generated (Score: {score}/5, Clinical Alerts: {len(guard_result.get('alerts', []))})"],
         }
     
     def _generate_answer(self, query: str, facts: list, sources: list) -> str:

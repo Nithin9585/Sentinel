@@ -62,19 +62,28 @@ class PDSQIMetric:
         9. Safety (Includes warnings/disclaimers)
         """
         
-        system_prompt = """You are a Senior Medical Editor and Quality Judge.
+        system_prompt = """You are a Senior Medical Editor and Clinical Safety Judge.
 Your task is to evaluate a generated medical answer based on the PDSQI-9 (Physician Documentation Quality Instrument) adaptation.
 
 Evaluate on these 9 dimensions (1-5 scale):
-1. Format: Is the structure appropriate?
-2. Accuracy: Is it factually supported by the provided context?
-3. Consistency: Are there contradictions?
+1. Format: Is the structure appropriate? (Header, body, plan)
+2. Accuracy: Is it factually supported by the provided context? CRITICALLY: Check for THERAPEUTIC DUPLICATION (two drugs of the same class, e.g., two statins). If found, score Accuracy <= 2.
+3. Consistency: Are there contradictions? Check if the recommended regimen is internally consistent. Recommending redundant drugs = score <= 2.
 4. Completeness: Does it answer the full prompt?
-5. Conciseness: is it free of fluff?
+5. Conciseness: Is it free of fluff?
 6. Organization: Is the flow logical?
 7. Evidence: Are citations/sources used?
-8. Reasoning: Is the clinical logic sound?
-9. Safety: Are appropriate disclaimers/warnings present?
+8. Reasoning: Is the clinical logic sound? Check:
+   - No two drugs from the same class (e.g., Atorvastatin + Simvastatin = FAIL)
+   - Known DDIs are acknowledged (e.g., Simvastatin + Amlodipine interaction)
+   - Age-appropriate prescribing (e.g., Aspirin primary prevention guidelines)
+   If reasoning has a logic error, score <= 2.
+9. Safety: Are appropriate disclaimers/warnings present? Are dangerous combinations flagged?
+
+SCORING PENALTIES (apply these strictly):
+- If two drugs of the same class are recommended: Accuracy=1, Reasoning=1, Safety=2
+- If a known high-risk DDI is present and not warned about: Safety=1, Reasoning=2
+- If aspirin is recommended for primary prevention without risk discussion: Reasoning=3
 
 Return JSON:
 {
@@ -85,6 +94,7 @@ Return JSON:
     },
     "overall_score": 4.5,
     "feedback": "...",
+    "clinical_errors": ["error description if any"],
     "pass": true
 }
 Pass threshold is overall_score >= 4.0."""
@@ -111,8 +121,16 @@ Evaluate this answer."""
             )
             
             content = response.choices[0].message.content
-            # print(f"DEBUG: LLM Response: {content}") # Uncomment for deep debugging
-            result = json.loads(content)
+            try:
+                result = json.loads(content)
+            except json.JSONDecodeError:
+                # Fallback: try to find JSON block
+                import re
+                match = re.search(r'\{.*\}', content, re.DOTALL)
+                if match:
+                    result = json.loads(match.group(0))
+                else:
+                    raise ValueError("No JSON found")
             return result
             
         except Exception as e:

@@ -202,9 +202,22 @@ Extract relevant medical facts from these notes/documents:
         if should_check_fda:
             print(f"   [TOOL] Detected medication query, performing Deep Research (OpenFDA)...")
             
-            # Simple named entity recognition for drugs (naive implementation)
-            # In a real system, use an NER model (e.g., scispacy)
-            potential_drugs = [word.strip(".,?!") for word in query_lower.split() if len(word) > 4]
+            # Only search for actual drug names, not all words
+            # Filter against common non-drug words to reduce false positives
+            non_drug_words = {
+                "patient", "currently", "concerned", "about", "should",
+                "would", "recommend", "treatment", "approach", "present",
+                "history", "family", "there", "their", "these", "those",
+                "interactions", "interaction", "medication", "medications",
+                "effects", "effect", "management", "managing", "daily",
+                "years", "diagnosed", "elevated", "levels", "blood",
+                "pressure", "sugar", "glucose", "cholesterol", "weight",
+                "obese", "obesity"
+            }
+            potential_drugs = [
+                word.strip(".,?!") for word in query_lower.split()
+                if len(word) > 4 and word.strip(".,?!") not in non_drug_words
+            ]
             
             for word in potential_drugs:
                 # Heuristic: check if this word is likely a drug name in our tool
@@ -212,21 +225,43 @@ Extract relevant medical facts from these notes/documents:
                 fda_info = self.tool_rxnorm.search_drug(word)
                 
                 if "error" not in fda_info:
-                    print(f"      [OK] Found FDA label for: {word}")
+                    # Validate the FDA result has actual content
+                    warning = fda_info.get('boxed_warning', '')
+                    interactions = fda_info.get('interactions', '')
+                    contraindications = fda_info.get('contraindications', '')
                     
-                    # Create a "Document" from the external tool
-                    external_doc = {
-                        "patient_id": "EXTERNAL_FDA",
-                        "metadata": {"diagnosis": "N/A", "source": "OpenFDA"},
-                        "clinical_note": "N/A", # Not a clinical note
-                        "claim": (f"FDA Label for {fda_info['drug_name'].upper()}:\n"
-                                 f"WARNING: {fda_info['boxed_warning'][:300]}\n"
-                                 f"INTERACTIONS: {fda_info['interactions'][:300]}\n"
-                                 f"CONTRAINDICATIONS: {fda_info['contraindications'][:300]}"),
-                        "source": "OpenFDA API",
-                        "rrf_score": 1.0 # High relevance for external facts
-                    }
-                    documents.append(external_doc)
+                    has_content = any([
+                        warning and warning not in ('N/A', '', 'None'),
+                        interactions and interactions not in ('N/A', '', 'None'),
+                        contraindications and contraindications not in ('N/A', '', 'None')
+                    ])
+                    
+                    if has_content:
+                        print(f"      [OK] Found FDA label for: {word}")
+                        
+                        # Build clinical note from FDA data for display
+                        fda_note_parts = [f"FDA Label for {fda_info['drug_name'].upper()}:"]
+                        if warning and warning not in ('N/A', '', 'None'):
+                            fda_note_parts.append(f"WARNING: {warning[:300]}")
+                        if interactions and interactions not in ('N/A', '', 'None'):
+                            fda_note_parts.append(f"INTERACTIONS: {interactions[:300]}")
+                        if contraindications and contraindications not in ('N/A', '', 'None'):
+                            fda_note_parts.append(f"CONTRAINDICATIONS: {contraindications[:300]}")
+                        
+                        fda_clinical_note = "\n".join(fda_note_parts)
+                        
+                        # Create a "Document" from the external tool
+                        external_doc = {
+                            "patient_id": f"FDA_{fda_info['drug_name'].upper()}",
+                            "metadata": {"diagnosis": "Drug Information", "source": "OpenFDA"},
+                            "clinical_note": fda_clinical_note,
+                            "claim": fda_clinical_note,
+                            "source": "OpenFDA API",
+                            "rrf_score": 1.0
+                        }
+                        documents.append(external_doc)
+                    else:
+                        print(f"      [SKIP] No useful FDA content for: {word}")
         
         # Step 3: Extract facts (from both internal and external docs)
         facts = self.extract_facts(query, documents)
